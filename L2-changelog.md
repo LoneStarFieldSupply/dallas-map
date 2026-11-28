@@ -1,5 +1,83 @@
 # L2 listings changelog
 
+## 2026-11-28 (America/Chicago) — daily update
+
+Daily pass one day after the Nov 27 update. `git fetch` showed main at 7fc0006 (the Nov 27 update) with no newer commits. The unmerged `cursor/*` branches were checked and none mention any property added today. I looked only for new listings, units and businesses and did not redo earlier rejections. Scope was the mapped Dallas areas plus The Colony, Lewisville, Addison, Coppell, Las Colinas, Grapevine and nearby areas. **Plano was excluded.**
+
+Sources:
+- HAR loaded through the web fetcher (direct box requests still return HTTP 403). The 2BR sweep covered the priority townhome ZIPs 75208, 75214 and 75203; 75202 and 75218 timed out.
+- Apartments.com search pages loaded, but property pages timed out.
+- Official RentCafe-based floor-plan pages, Peek, brightplace and Apartment List were used for unit rows.
+
+Housing rules unchanged:
+- 2BR, at least 1,100 sf.
+- $2,100 baseline and $2,200 hard cap for apartments and condos, with mandatory fees and any garage charge counted (Nov 20 rule).
+- Apartments need a community parking garage. Townhomes need a private/attached garage and may run to about $2,400 with the overage flagged.
+- Actual unit rows and face rent only.
+
+**One apartment card was added to the orange L layer. No gym or supplement store was added.** Nothing already on the map was removed or changed.
+
+### Added (orange L)
+1. **The Langford**: 200 W Commerce St, Dallas 75208 (Trinity Groves / West Dallas edge; built 2020, 315 units, 4-story wrap)
+   - Official site, Nov 28. Totals include base rent plus $149.15/mo in mandatory fees:
+     - B2a #347: 1,154 sf, **$2,033.15** total (base $1,884) on a **6-month** term, available now.
+     - B2a #356: 1,154 sf, **$2,141.15** total (base $1,992) on an 18-month term, **available Jan 7, 2027** (January confirmed).
+     - B2 #237: 1,151 sf, $2,164.15 total (base $2,015) on a 17-month term; RentCafe shows it available Dec 8.
+     - Not used: B1 is 1,067 sf (under 1,100). B4 is 1,226 sf from $2,229+ (over the cap).
+   - Parking:
+     - Reserved parking is $65/mo per rentable.co. With it, #347 is about $2,098 and #356 about $2,206 (over the cap).
+     - Whether unreserved garage parking is free was **not confirmed**. #356 fits the cap only if it is.
+   - Special: rentable.co shows "Look and Lease 11/27–11/30, 8 weeks free". It is not netted out.
+   - Parking type: community parking garage (structured deck). The official site does not describe parking. Evidence:
+     - The Esri aerial at the address point shows a central multi-level deck, with cars on the roof level, wrapped by the building.
+     - A RentCafe resident review (Apr 2025) mentions the "4th floor of garage".
+   - Quality:
+     - Official finishes: quartz, stainless appliances, floor-to-ceiling windows, in-unit W/D, walk-in closets.
+     - Official MLS-style photos of units 255 and 443 (some of 255 virtually staged) show navy-and-wood two-tone cabinets, white quartz, matte-black fixtures, wood-look plank floors, a glass shower and a built-in closet system. These are close to the Maple District Lofts / The Griffin finish level.
+     - brightplace: building quality 4.4, management 4.6, maintenance 4.6, overall 3.4 (noise and pet-waste complaints). RentCafe: 4.5 from 14 reviews.
+   - Views: "Downtown Dallas Views" is an official feature in select units but is **not verified** for #347 or #356. The #347 listing mentions a pool view. There is a sky lounge with skyline views.
+   - On-site fitness center with a cardio studio. It is not a serious outside gym; the nearest mapped one is Hunger in the Wild, about 1.6 mi.
+   - Downsides:
+     - Walk Score is 52 on RentCafe (49 on rentable.co); Transit 48, Bike 61. The area is car-dependent.
+     - The aerial shows salvage/industrial yards to the west and construction lots to the north, so the block is industrial-edge.
+     - The cheapest row is a 6-month term.
+   - Pets (official): cats and dogs, max 2, $400 non-refundable fee and $25/mo per pet. Lucy would need an assistance-animal accommodation (not assumed).
+   - Straight-line distances: Skyline Trinity (APT) about 0.5 mi, The Griffin about 1.3 mi, Hunger in the Wild about 1.6 mi, Luxx Sports Nutrition about 2.2 mi, 605 W Page Ave about 2.4 mi, Planet Fitness 12th St about 2.5 mi.
+   - Pin: Esri PointAddress for 200 W Commerce St (score 100, reverse geocode matches), 32.7740965, -96.8244642.
+   - Commute: ~16 min est. from 9.2 mi straight-line to Tower 909 (≈1.72 min per straight-line mile). Not a live driving time.
+   - Photo: official floor-plan gallery kitchen photo from unit 443 (resource.rentcafe.com), labeled as not a listed unit.
+   - Sources: [official B2a](https://www.thelangforddallas.com/floorplans/b2a), [official amenities](https://www.thelangforddallas.com/amenities), [RentCafe](https://www.rentcafe.com/apartments/tx/dallas/the-langford-by-arium/default.aspx), [rentable.co](https://www.rentable.co/dallas-tx/the-langford), [brightplace](https://www.brightplace.ai/property/tx/dallas/the-langford), [dallasapartmentbuildings.com](https://dallasapartmentbuildings.com/places/the-langford/).
+   - Reason: a 2020 garage-wrap building with strong building and management scores and two 1,154 sf units under the cap, one with confirmed January availability. Flags: the 6-month-term price, unconfirmed parking cost, and an industrial-edge location.
+
+### Checked and not added (housing)
+- **The Crosby** (400 S Hall St, 75226; 2019, 336 units). Not added: rows conflict by about $250 and building quality is low.
+  - Official totals (base + $55 mandatory): B1 #354, 1,104 sf, $1,983 (13-mo, available Jan 24, 2027); B2 1,133 sf #238 $1,993 and #245 $2,098. Covered garage on every floor.
+  - brightplace shows the same units about $250 higher (B1 $2,240, B2 $2,277–2,447).
+  - brightplace building quality 2.8, with garage break-ins, elevator outages and a broken gate.
+- **Ambrose** (2901 Indiana Blvd): Farmers Branch plan, 1,256 sf, $1,990 total (15-mo, Dec 11), garage $25. Built 2008 and renovated 2024; ApartmentRatings 3.2 with elevator and garage-security complaints. Not added on quality.
+- **The Continental** (1810 Commerce St): 2E C-0722, 1,326 sf, $1,978 total, plus garage $100–175. Same Mercantile Place complex as The Element / The Merc (turned down earlier). Reports of an about-40-car garage break-in in 2024; Google 3.3. Not added.
+- **Skyline Farmers Market** (Weidner, 2016): B1 1,107 sf $1,665 total, B6 1,348 sf $2,030, but parking is a paid add-on and brightplace building quality is 1.5 (pests, mold). Not added.
+- **Marquis at Texas Street**: 2D-R 1,167 sf $2,017–2,047 with a free same-floor garage space, but brightplace building quality is 2.1 (elevator outages, mold, break-ins). Not added.
+- **Hall Street Flats** (1,148–1,295 sf, $1,925–2,020 + amenity fee; building quality 2.9, roaches): not added.
+- **Westerly** (1,102–1,110 sf, $1,865–1,925 + $179 fees; building quality 1.9): not added.
+- **Zang Triangle** (Hickory 1,167 sf $1,879–1,899; building quality 2.9, elevators and trash): not added.
+- **Luxia Swiss Ave**: the 1,160 sf B3 is no longer on the official site, and B4 is 1,086 sf. Not added.
+- **1900 Pacific**: B2A at $2,212 is an affordable-housing row; market B2/B3 is $2,482+ plus garage $105–150. Over the cap.
+- Over the cap or too small:
+  - Over the cap: Modera St. Paul (1,100+ sf plans from $2,365), Harvest Lofts (Akard 1,163 sf $2,399), East Quarter (2BR $3,927+).
+  - Too small: The Galbraith (2BR 860 sf) and East 9th (872–929 sf).
+  - Statler Residences: Monaco 1,158 sf has no price, and the garage is $120–200.
+- HAR priority ZIPs (75208, 75214, 75203): no new qualifying townhome. 7207 Gaston Ave #903 (2023) is $3,200. 6238 Winton St is a 1984 duplex at $2,395 with no garage stated.
+
+### Gyms and supplement stores
+No gym or supplement store was added.
+- Gym searches (Dallas, Design District, Deep Ellum, Oak Cliff, Irving, Lewisville, Coppell, Grapevine, Addison) only turned up gyms already mapped or already reviewed (Absolute Recomp ×3, Hunger in the Wild, Dallas Barbell).
+- Supplement searches in Grapevine, Irving, Coppell, Lewisville, Addison, The Colony and Carrollton only turned up stores already mapped (Alpha Fuel Nutrition, Fit Core, Ultimate Sports Nutrition) or chains (GNC, Total Nutrition).
+
+### Notes
+- Dedup: The Langford was not on any layer (L2, APT, TH, THG, budget, Grapevine), in any earlier changelog section or on any unmerged branch. Counts: L2 53 (was 52), gyms 96, supplement stores 63.
+- No property, landlord, agent, gym or store contact, applications, tours, memberships or payments from this pass.
+
 ## 2026-11-27 (America/Chicago) — daily update
 
 Daily pass one day after the Nov 26 update. The Nov 26 changelog had been pushed only to the branch `cursor/daily-map-2026-11-26-031f`, so that commit was cherry-picked onto main first and used for dedup. I looked only for new listings, units and businesses and did not redo earlier rejections. Scope was the mapped Dallas areas plus The Colony, Lewisville, Addison, Coppell, Las Colinas and nearby areas. **Plano was excluded.** HAR's rental search loaded today through the web fetcher (direct requests from the box still returned HTTP 403). The 2BR HAR sweep covered 75201, 75203, 75204, 75206, 75207, 75208, 75214, 75215, 75218, 75219, 75223, 75226, 75228, 75246, 75019 and 75001; 75202, 75212 and 75039 timed out. Townhome search was concentrated on Downtown and its edges, Bishop Arts / North Oak Cliff and White Rock Lake. Apartments.com timed out on every request. Housing rules unchanged: 2BR, at least 1,100 sf, a $2,100 baseline and the $2,200 hard cap for apartments and condos, a community parking garage for apartments (a private/attached garage for townhomes, which may run to about $2,400 with the overage flagged), actual unit rows, and face rent. **One townhome card was added to the orange L layer. No gym or supplement store was added.** Nothing already on the map was removed or changed.

@@ -744,7 +744,16 @@ window.HOUSING_PHOTOS={
     "checked": "2026-11-25",
     "linkType": "gallery",
     "note": "The image file name identifies unit 3086; its floor plan is not stated, and 3086 is not one of the listed available units."
+  },
+  "L2|The Langford": {
+    "src": "https://resource.rentcafe.com/image/upload/q_auto,f_auto,c_limit,w_1140/s3/2/55533/31-web-or-mls-200%20w%20commerce%20st%20443-2006-007.jpg",
+    "alt": "The Langford apartment kitchen with navy lower and light-wood upper cabinets, white quartz, matte-black faucet, stainless appliances and wood-look floors",
+    "kind": "community",
+    "caption": "Official floor-plan gallery photo from unit 443, not a listed unit",
+    "gallery": "https://www.thelangforddallas.com/floorplans",
+    "credit": "The Langford (official site)",
+    "checked": "2026-11-28",
+    "linkType": "gallery",
+    "note": "The image file name identifies 200 W Commerce St unit 443. Its floor plan is not stated, and 443 is not one of the listed units (#347, #356, #237). Some other official photos of unit 255 are labeled virtually staged."
   }
-
-
 };
