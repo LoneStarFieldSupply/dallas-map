@@ -1,5 +1,48 @@
 # L2 listings changelog
 
+## 2026-11-29 (America/Chicago) — daily update
+
+Daily pass one day after the Nov 28 update. `git pull` showed main at f0effe2 (the Nov 28 update) with no newer commits. I looked only for new listings, units and businesses and did not redo earlier rejections. Scope was the mapped Dallas areas plus The Colony, Lewisville, Addison, Coppell, Las Colinas and nearby areas. **Plano was excluded.** Housing rules are unchanged from Nov 28: 2BR, at least 1,100 sf, a $2,100 baseline and $2,200 hard cap for apartments and condos (mandatory fees and any garage charge counted), a community parking garage for apartments, a private/attached garage for townhomes (up to about $2,400 with the overage flagged), actual unit rows, face rent, and pets allowed. Quality was compared with Maple District Lofts, The Griffin, 4539 Cedar Springs and 2403 N Washington #337.
+
+Sources:
+- HAR loaded through the web fetcher. The 2BR rental sweep covered the priority townhome ZIPs 75202, 75203, 75208, 75212, 75214, 75218 and 75226, plus 75204, 75206, 75219 and 75238. HAR's 75226 community list was used to find Deep Ellum apartment communities not reviewed before.
+- Apartments.com timed out through the web fetcher and returned "Access Denied" to the box browser, so it could not be used today.
+- Official and manager pages (LiveBH, Willow Bridge, Bishop Ridge, RentCafe) plus brightplace, ApartmentRatings and Apartment Finder were used for unit rows, fees and reviews.
+
+**Nothing was added this pass: no housing card, no gym and no supplement store.** Nothing already on the map was removed or changed. Orange L (L2) stays **53**. Gyms stay **96**. Supplement stores stay **63**.
+
+### Checked and not added (housing)
+- **Sylvan Thirty** (750 Fort Worth Ave, Dallas 75208; built 2014, 201 units, BH Management): the official BH B3 page shows 2/2.5, 1,268 sf, #0206 at **$1,797 total** and #0332 at $1,910 total, both available now. BH's totals include required monthly charges. B2 (1,162 sf) is "call for info", and B1 is 1,084 sf (under 1,100). Official special: January rent free on new leases; face rent is used. The official features list a parking garage and underground parking, and ApartmentRatings lists reserved, gated garage spaces. Apartments.com lists a $75/mo parking fee, which would put #0206 at about $1,872. Official 2026 photos show renovated interiors: two-tone shaker cabinets, white quartz, stainless appliances and plank floors. Pets: 2 max, $25/mo pet rent, with a breed list (Apartment Finder). **Not added on upkeep:** ApartmentRatings is 3.9 (118). Reviews from 2025–2026 describe repeated elevator outages, garage gates left open, car break-ins, and all four tires stolen from one car. Older reviews describe flooding in the garage. That is the same pattern that kept The Element, Lakeside Lofts and Mosaic off.
+- **Factory Design District** (120 Turtle Creek Blvd, 75207; 309 units, Willow Bridge): Staycio (verified Nov 3) lists B4 1,113 sf $1,820, B8 1,209 sf $1,867 and B9.2 1,364 sf $2,122. Some plans are income-qualified. Apartments.com says garage parking is free. **Not added on upkeep:** brightplace scores building quality 2.2 and maintenance 2.5 (200+ reviews). Reviews describe long elevator outages, garage-gate failures, pet waste in stairwells and pests. Apartments.com renter rating is 3.1 (9).
+- **The Bowie at Bishop Ridge** (405 N Ewing Ave, 75203; 2025): B1 2/2 is 1,102 sf, about $2,099 (Realtor.com). The official page says parking is one unassigned surface space per home. Fails the garage rule.
+- **The Parker at Bishop Ridge** (800 Comal St, 75203; new): the only 2BR is B1 at 1,014 sf (under 1,100). Parking is covered/open surface. Not added.
+- **Marquis on Gaston** (2752 Gaston Ave, 75226; 1995, 18 three-story buildings, CWS): RentCafe shows 2/2 1,139 sf #16-01631 at $1,843+ base, with a multilevel garage and pets allowed (breed list). RentCafe rating is 4.5 (72). **Not added on quality:** 1995 garden-style walk-up buildings with wood-burning fireplaces and built-in bookcases. W/D connections are the standard feature. Noise is rated 3.5, and reviews mention an overcrowded garage. Finishes are below the four reference listings.
+- **Deep Ellum communities not reviewed before** (from HAR's 75226 list). All are over the cap for 2BR at or above 1,100 sf:
+  - **Juniper** (4003 Commerce St, 2025): 2BR from $2,670.
+  - **2800 Taylor** (2024): 2BR $2,802–$3,653 total.
+  - **The Willow** (3900 Commerce St, 2023): 2BR from $2,379 total; 1,148 sf at $2,762.
+  - **The Case Building** (3131 Main St): 2BR base $2,671+, plus $75 garage.
+  - **The Hamilton** (2525 Elm St): 2BR from $2,711.
+  - Not priced: Mitchell Lofts, Futura Lofts, Deep Ellum Lofts, Continental Lofts and Adam Hats Lofts list only 1BR price ranges on HAR (1913–2000 buildings).
+- **HAR rows** compared with the Nov 28 files:
+  - 75202, 75203, 75208 and 75214 showed no new qualifying rows.
+  - New in 75204:
+    - 4845 Swiss Ave #303: 1923 building, 1,085 sf.
+    - 4315 Munger Ave: 1-story house, 6 photos.
+    - 4136 Cole Ave #4: 1960 building, $2,295.
+  - 75206 and 75219 rows are 1920s–1980s condos and fourplexes with no garage; 4116 Rawlins #302 is 1,078 sf.
+  - 75212 townhomes (1140 Manacor Ln $2,999, 1074 Manacor Ln $3,100) are 3BR and over the ~$2,400 ceiling.
+  - 75218 and 75238 had only 1940s–1980s houses and fourplexes, plus Eastlake Residences rows (already on L2).
+
+### Gyms and supplement stores
+No gym or supplement store was added.
+- **StackFit Pro** (1540 E Belt Line Rd, Coppell): a directory listing shows 24-hour hours, but the linked website returned 404. No official equipment list could be verified. Not added.
+- **ARC Nutrition** (4040 W Royal Ln Ste 100, Irving): it shares a suite with Stem-Kine and Aidan Products, and its listed hours are Mon–Fri 8–5. It looks like a supplement maker's office, not a retail pre-workout shop. Not added.
+- Dallas County supplement directory results were stores already mapped or reviewed (Bemoxie, 5 Star, Ultimate Sports Nutrition, JSN, Alpha Royal, GNC) or Herbalife nutrition clubs (The Pink Spot Nutrition, Sweet Cactus Nutrition). HIGH LIFE DISTRIBUTIONS (735 N Westmoreland Rd) is a weight-loss product seller open Fri–Sun with no sports-supplement evidence. None added.
+
+### Notes
+- No property, landlord, agent, gym or store contact, applications, tours, memberships or payments from this pass.
+
 ## 2026-11-28 (America/Chicago) — daily update
 
 Daily pass one day after the Nov 27 update. `git fetch` showed main at 7fc0006 (the Nov 27 update) with no newer commits. The unmerged `cursor/*` branches were checked and none mention any property added today. I looked only for new listings, units and businesses and did not redo earlier rejections. Scope was the mapped Dallas areas plus The Colony, Lewisville, Addison, Coppell, Las Colinas, Grapevine and nearby areas. **Plano was excluded.**
