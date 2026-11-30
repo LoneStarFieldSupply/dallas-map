@@ -1,5 +1,40 @@
 # L2 listings changelog
 
+## 2026-11-30 (America/Chicago) — daily update
+
+Daily pass one day after the Nov 29 update. `git pull` showed main at d6481e5 (the Nov 29 update) with no newer commits. I looked only for new listings, units and businesses and did not redo earlier rejections. Scope was the mapped Dallas areas plus The Colony, Lewisville, Addison, Coppell, Las Colinas/Irving and nearby areas. **Plano was excluded.** Housing rules are unchanged from Nov 28/29: 2BR, at least 1,100 sf, a $2,100 baseline and $2,200 hard cap for apartments and condos (mandatory fees and any garage charge counted), a community parking garage for apartments, a private/attached garage for townhomes (up to about $2,400 with the overage flagged), actual unit rows, face rent, and pets allowed. Quality was compared with Maple District Lofts, The Griffin, 4539 Cedar Springs and 2403 N Washington #337.
+
+Sources:
+- HAR loaded through the web fetcher (direct box requests still return HTTP 403). The rental sweep covered the priority townhome ZIPs 75202, 75203, 75208, 75212, 75214, 75218 and 75226, plus 75204, 75206, 75219 and 75238. The 75203/75204/75206/75208/75214/75219 pages were diffed row by row against the saved Nov 29 pages. 2BR-filtered HAR pages were also checked for The Colony 75056, Lewisville 75057/75067, Addison 75001, Coppell 75019 and Irving 75038/75039/75063. HAR's 75208 community list was used to recheck Bishop Arts / West Dallas apartment communities.
+- Apartments.com was not needed for a decision today; its LTD West Commerce page was read only through search results.
+- Official community sites (The Caroline, LTD West Commerce), Coldwell Banker / Estately / Rent.com (NTREIS copies) and Apartment Guide were used for unit rows and terms.
+
+**Nothing was added this pass: no housing card, no gym and no supplement store.** Nothing already on the map was removed or changed. Orange L (L2) stays **53**. Gyms stay **96**. Supplement stores stay **63**.
+
+### Status flag on an existing card (no change made)
+- **2525 Champagne Dr, Irving** (on L2 since Nov 24): HAR's 75038 2BR rental page on Nov 30 shows it as **"For Rent Under Contract - P"** (pending) at $2,400. The card was not edited or removed; it should be treated as likely unavailable unless the listing returns to active.
+- Other mapped HAR units still show active: 130 Barrington Ln, Lewisville ($2,195) and 4703 Columbia Ave #104 ($2,200). Eastlake Residences rows (10030 Garland Rd) are still listed.
+
+### Checked and not added (housing)
+- **300 Canyon Ln, Irving 75063** (Valley Ranch; 1985 townhome, 2/2.5, 1,621 sf, attached 1-car garage, $2,250, HOA $240/yr; MLS 21407784, new to this log): not added. Rent.com's copy of the listing says **No Pets**, so it fails the pets rule. The listing has been up since Oct 12, and the agent's HAR profile shows the record as "Sold 11/16/2026" while the rent page still says Active, so its status is also inconsistent.
+- **525 Ranch Trl #146** ($2,195, 1,415 sf) and **517 Ranch Trl #127** ($2,099, 1,189 sf), Irving (Villas at Valley Ranch; 1985 condos): same complex as 529 Ranch Trl #152, which was turned down because MLS parking is common lots with no garage. These rows document no garage either. Not added.
+- **251 S Mill St #330, Lewisville 75057** (2018 condo, 2/2, 1,642 sf): $2,250 is over the $2,200 condo cap. Not added.
+- **The Caroline** (1400 W Commerce St, 75208): rechecked because HAR now shows 2BR "from $2,130". The official floor-plan page shows that the low rows are under 1,100 sf (B3PFC 1,027 sf and B180 1,085 sf at $2,329 total). The 1,100 sf and larger plans start at $2,454 (B2PFC 1,116 sf) and run $2,644–$3,484 total. No material change, still over the cap.
+- **LTD West Commerce** (305 W Commerce St, 75208): the official site still lists only B1 1,074 sf rows (#112/#150 $1,905.50 total, #312 $1,955.50; under 1,100 sf). Apartment Guide shows B2 1,121 sf rows #256/#261/#446 at $1,900–$2,003 and B3a #301 1,368 sf at $2,170 (Jul 8). The official site does not show those units, so they are not corroborated. Apartments.com's renter rating is 2.8 (12). Not added.
+- **2933 Shelby Ave, 75219** reappeared as new against Nov 29. It was already turned down Nov 25 (1973 condo, $2,300, over the condo cap).
+- HAR diffs against Nov 29 found no other new 2BR rows at $1,700–$2,450 and 1,050 sf or more in 75203, 75204, 75206, 75208 or 75214. 75202 had only 1BR rows plus one 840 sf 2BR. In 75226 the only 2BR rows were 4703 Columbia #104 (already on L2) and 431 Exposition Ave ($3,000). 75212 had only 3–8BR rows. 75218 and 75238 had 1940s–1980s houses and fourplexes plus Eastlake Residences (already on L2).
+- Suburban 2BR pages turned up only rows already reviewed: 5960 Lost Valley Dr / 5980 Stone Mountain Rd (The Colony), 2925 Saint Andrews Dr and 130 Barrington Ln (Lewisville), 270 Legends Dr (still pending), the 449 Harris St Windance condos (Coppell), 2464 Southcourt Cir, 2521 Rue De Ville and the Las Brisas Hills condos (Irving), and Grand Treviso #466 (1,092 sf). Over the window or not townhome/apartment stock: 802 Milton Way, Coppell ($2,900), 4444 Jardin St, Irving ($2,450), 610 Via Ravello #201 ($3,500) and 330 Las Colinas Blvd E #1006 ($2,900); 1981–1985 Coppell single-family houses and a duplex. 15831 Breedlove Pl #118, Addison is $2,890 and under contract.
+- Other HAR 75208 communities are over the cap or have no 2BR of 1,100 sf or more: **Kessler Bluffs** (1000 Fort Worth Ave, 2023) 2BR $2,750–$3,222; **Uniti Bishop Arts** 2BR $2,500; **Magnolia on Zang Two** $2,235+ (gated carports, turned down earlier). **Forma at the Park** is a 1965 property, below the reference finish level. Treehaus, Bishop Highline, Bishop Flats, Madison at Bishop Arts, Victor Prosper II, Infinity on Yorktown, 212 Melba and 411 W Commerce list only studios and 1BRs.
+
+### Gyms and supplement stores
+No gym or supplement store was added this pass.
+- New-opening searches turned up nothing in scope. HercSupps Richardson (opened Nov 2025) and Bemoxie are already mapped. **Fitness Store by Bella & Co.** (7526 Main St, Frisco; opened Nov 20, 2026) is a home-gym equipment showroom that also sells protein, not a pre-workout specialty shop. The **LSKD 1% Better Hub** at the Omni was a one-day Nov 21 pop-up.
+- Gyms: **Archon Weightlifting** (East Dock, 900 E Clarendon Dr Suite 180, 75203) is a coached-class weightlifting club with a free Saturday open mat. It was already reviewed on Nov 26 with no official equipment list. **LiftHER** was turned down earlier as a women-only class studio. Nothing new qualified.
+- An Irving/Lewisville/Carrollton/Oak Cliff search for independent supplement stores returned no new storefront with a sourced multi-brand pre-workout selection.
+
+### Notes
+- No property, landlord, agent, gym or store contact, applications, tours, memberships or payments from this pass.
+
 ## 2026-11-29 (America/Chicago) — daily update
 
 Daily pass one day after the Nov 28 update. `git pull` showed main at f0effe2 (the Nov 28 update) with no newer commits. I looked only for new listings, units and businesses and did not redo earlier rejections. Scope was the mapped Dallas areas plus The Colony, Lewisville, Addison, Coppell, Las Colinas and nearby areas. **Plano was excluded.** Housing rules are unchanged from Nov 28: 2BR, at least 1,100 sf, a $2,100 baseline and $2,200 hard cap for apartments and condos (mandatory fees and any garage charge counted), a community parking garage for apartments, a private/attached garage for townhomes (up to about $2,400 with the overage flagged), actual unit rows, face rent, and pets allowed. Quality was compared with Maple District Lofts, The Griffin, 4539 Cedar Springs and 2403 N Washington #337.
