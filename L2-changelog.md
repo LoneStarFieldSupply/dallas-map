@@ -1,5 +1,38 @@
 # L2 listings changelog
 
+## 2026-12-04 (America/Chicago) — daily update
+
+Daily pass one day after the Dec 3 update. `git fetch` showed main at 9881d2a (the Dec 3 update), in sync with origin, with no newer commits. I looked only for new listings, units and businesses and did not redo earlier rejections. Scope was the mapped Dallas areas plus The Colony, Lewisville, Addison, Coppell, Las Colinas/Irving, Grapevine and nearby areas. **Plano was excluded.** Housing rules are unchanged from Nov 28 – Dec 3: 2BR, at least 1,100 sf, a $2,100 baseline and $2,200 hard cap for apartments and condos (mandatory fees and any garage charge counted), a community parking garage for apartments, a private/attached garage for townhomes (up to about $2,400 with the overage flagged), actual unit rows, face rent, and pets allowed. Quality was compared with Maple District Lofts, The Griffin, 4539 Cedar Springs and 2403 N Washington #337.
+
+Sources:
+- Direct box requests to HAR returned HTTP 403 again today (PerimeterX "Access to this page has been denied"), so HAR rental pages were loaded through the web fetcher (first results page per ZIP). Covered: priority ZIPs 75202, 75203, 75208, 75212, 75214, 75218 and 75226, plus 75201, 75204, 75206 and 75219, and the suburban ZIPs 75056 (The Colony), 75057/75067 (Lewisville), 75001 (Addison), 75019 (Coppell), 75038/75039/75063 (Irving/Las Colinas) and 76051 (Grapevine). Rows were diffed against the saved Nov 30 and Dec 3 sweeps and every address in this changelog. 75207, 75215, 75238 and 75246 were not re-fetched today.
+- Official sites and listing aggregators (Rent.com, dallashighriseapartments.com, The National Residences) were read for the new-community check.
+
+**Nothing was added this pass: no housing card, no gym and no supplement store.** Nothing already on the map was removed or changed. Orange L (L2) stays **53**. Gyms stay **96**. Supplement stores stay **63**. housing-photos.js is unchanged.
+
+### Status of existing cards (no change made)
+- **2525 Champagne Dr, Irving** still does not appear in HAR's 75038 rental results (pending since Nov 30). Card left in place; treat it as likely unavailable.
+- Still listed on HAR today: **130 Barrington Ln**, Lewisville ($2,195, Active), **4703 Columbia Ave #104** ($2,200, Active) and Eastlake Residences rows (10030 Garland Rd; #0203 2BR 1,294 sf at $2,299).
+
+### Checked and not added (housing)
+- **Lone Star Gas Lofts** (300 S St Paul St, 75201; new to this log): 1931 Art Deco conversion with an attached limited-access garage. dallashighriseapartments.com (checked Nov 24) shows 2BR N0202, 1,377 sf, $2,058, ready Dec 5. The official site (lsglofts.com) publishes no unit rows, so that unit is not corroborated. Rent.com lists only B07 (1,169 sf) at $2,450. Apartments.com (per dallashighriseapartments) says required monthly fees of $83 or $162 apply, and garage parking is extra at an unpublished price, so N0202 would be about $2,141–$2,220 before the garage, at or over the $2,200 cap. About half the homes carry income limits under the City of Dallas program. The official finish description (granite, black-on-black appliances) is below the reference finish level. Not added.
+- **The National Residences / The Drever** (1401 Elm St, 75202; new to this log): official 2BR rows start at $3,264 total (B3, 1,324 sf). Over the cap.
+- **701 E Main St #22107, Lewisville 75057** (Ellis at Old Town; 2026 townhome, 2/2.5, 1,319 sf, $2,525): over the ~$2,400 townhome ceiling. Not added.
+- **1100 N Zang Blvd #307, 75203** (2023, 2BR 1,277 sf, $2,299) and **830 N Zang Blvd #1303, 75208** (2020, 2BR 1,150 sf, $2,399): over the $2,200 apartment cap. **2175 Tucker St #2102, 75214** rose from $2,156 to $2,180; it was already reviewed.
+- **4021 Winter Park Ln, Addison 75001** (1980 single-family house, 2BR 1,371 sf, $2,400): a detached house, not apartment or townhome stock. Not added.
+- Las Brisas Hills rows (4234 Cuesta Dr, 2606 Encina #2, 2625 Encina Dr #4, 4371 Madera Rd #4; 1981–1984) and 408 Santa Fe Trl #61 (Riverwalk, 1986) are in complexes already turned down. Every other row in the swept ZIPs was already in the Nov 30 / Dec 3 sweeps or this changelog, or was a 1920s–1980s house/fourplex, a 3BR+, or over the cap.
+
+### Gyms and supplement stores
+No gym or supplement store was added this pass.
+- **Bishop Arts Fitness** (233 Sunset Ave, 75208; new to this log): the official site describes a coach-led group and personal-training gym (barbells, Rogue rig, Echo bikes, rowers; Mon–Fri 5:30am–7:30pm, Sat 7am–2pm). It is a class/coaching facility, not an open gym, the same category turned down for BMF and LiftHER. Not added.
+- **Oak Cliff Muscle Factory** (408 W Jefferson Blvd Suite 200): still no official page; third-party directories only (GymGazette, BestProsInTown). Left off as on the earlier pass.
+- **Padel Haus Dallas** (1500 Dragon St) has only a "December 2026 target" from a third-party blog, so no opening is claimed. **Crunch Golden Triangle** (Fort Worth, opened Dec 3) is outside the mapped area.
+- Supplement searches turned up only mapped or already-reviewed stores (Bemoxie, 5 Star, Ultimate Sports Nutrition, Alpha Fuel, JSN, Total Nutrition) and chains. **PWDRS** (5055 Norwood Rd #567831) has a mailbox-style suite number and no storefront evidence. Not added.
+
+### Notes
+- Dedup: none of the candidates above is on any layer.
+- No property, landlord, agent, gym or store contact, applications, tours, memberships or payments from this pass.
+
 ## 2026-12-03 (America/Chicago) — daily update
 
 Daily pass three days after the Nov 30 update. `git status` showed main at f5f5f66 (the Nov 30 update), in sync with origin, with no newer commits. **There are no Dec 1 or Dec 2 entries: no daily update was run or committed on those days.** I looked only for new listings, units and businesses and did not redo earlier rejections. Scope was the mapped Dallas areas plus The Colony, Lewisville, Addison, Coppell, Las Colinas/Irving, Grapevine and nearby areas. **Plano was excluded.** Housing rules are unchanged from Nov 28–30: 2BR, at least 1,100 sf, a $2,100 baseline and $2,200 hard cap for apartments and condos (mandatory fees and any garage charge counted), a community parking garage for apartments, a private/attached garage for townhomes (up to about $2,400 with the overage flagged), actual unit rows, face rent, and pets allowed. Quality was compared with Maple District Lofts, The Griffin, 4539 Cedar Springs and 2403 N Washington #337.
