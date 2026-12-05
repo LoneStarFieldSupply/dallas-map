@@ -1,5 +1,20 @@
 # L2 listings changelog
 
+## 2026-12-05 (America/Chicago) — daily update
+
+Daily pass one day after Dec 4. `git pull` showed main already up to date. This was a lighter sweep than earlier days: web searches for new January-2027 Dallas 2BR garage listings and new independent supplement stores, with results deduped against this changelog and index.html. Plano excluded. Rules unchanged ($2,100 baseline, $2,200 apartment cap incl. mandatory fees, community garage for apartments, private garage for townhomes, 2BR, 1,100 sf+).
+
+**Nothing was added: no housing card, gym or supplement store.** Nothing removed or changed. L2 stays **53**, gyms **96**, supplement stores **63**. housing-photos.js unchanged. HAR was not re-fetched today (403 to direct requests on prior days).
+
+### Checked and not added (housing)
+- **Alara Uptown** (2990 Blackburn St, 75204) #4139, 2BR 1,100 sf, $2,721 + ~$252 monthly fees, avail Jan 24 (brightplace aggregator, Nov 19): over cap.
+- **L2 Uptown** (2828 Lemmon Ave E) #3155, 1,085 sf, $2,940: under 1,100 sf and over cap.
+- **MAA Abbey** (2525 Worthington) #304, 1,700 sf townhome-style, $3,565 base, Jan 15: far over budget even for townhomes.
+- **MAA McKinney Avenue** (2815 Allen St) #1-276, 1,105 sf, $2,710, Jan 28: over cap.
+
+### Gyms and supplement stores
+Search surfaced Bemoxie (Dallas and Mesquite), Luxx Sports Nutrition and Ultimate Sports Nutrition; all are already mapped or previously reviewed in this log. No new gym or store found.
+
 ## 2026-12-04 (America/Chicago) — daily update
 
 Daily pass one day after the Dec 3 update. `git fetch` showed main at 9881d2a (the Dec 3 update), in sync with origin, with no newer commits. I looked only for new listings, units and businesses and did not redo earlier rejections. Scope was the mapped Dallas areas plus The Colony, Lewisville, Addison, Coppell, Las Colinas/Irving, Grapevine and nearby areas. **Plano was excluded.** Housing rules are unchanged from Nov 28 – Dec 3: 2BR, at least 1,100 sf, a $2,100 baseline and $2,200 hard cap for apartments and condos (mandatory fees and any garage charge counted), a community parking garage for apartments, a private/attached garage for townhomes (up to about $2,400 with the overage flagged), actual unit rows, face rent, and pets allowed. Quality was compared with Maple District Lofts, The Griffin, 4539 Cedar Springs and 2403 N Washington #337.
