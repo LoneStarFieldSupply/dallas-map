@@ -1,5 +1,27 @@
 # L2 listings changelog
 
+## 2026-12-06 (America/Chicago) — daily update
+
+Daily pass one day after Dec 5. `git pull` showed main at 881d639 (the Dec 5 update), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes, face rent on actual unit rows, Plano excluded.
+
+Sources: HAR rental results (first page per ZIP, through the web fetcher; direct box requests were 403 on earlier days) for 75201, 75202, 75203, 75204, 75206, 75207, 75208, 75214, 75218, 75219, 75226, 75238, 75246, 75056, 75057, 75067, 75001, 75019, 75038, 75039, 75063 and 76051. Rows with 2+ beds, at least 1,100 sf and $1,500–$2,450 were diffed against the saved Nov 25–Dec 4 sweeps, index.html and this changelog. Web searches covered new lease-ups, new gyms and new supplement stores.
+
+**Nothing was added: no housing card, gym or supplement store.** Nothing removed or changed. L2 stays **53**, gyms **96**, supplement stores **63**. housing-photos.js unchanged.
+
+### Checked and not added (housing)
+- **EastEnder** (1506 N Prairie Ave, 75204; built 2026; new to this log): the only 2BR is B1, 2/2, 1,169 sf. Apartment List (verified Dec 1) shows total prices of $2,671 (#206), $2,721 (#306) and $2,881 (#406) on 15-month terms, all available now. An NTREIS listing for #206 mentions 8 weeks free on a 15-month lease. Parking is listed as "Carport, Covered, Detached, Garage, Parking Lot". Over the $2,200 cap on face rent. Not added.
+- **6042 Vickery Blvd, 75206** (HAR; 1935 multifamily, 2BR 1,326 sf, $2,350): over the apartment cap, and it is not townhome stock with an attached garage. Not added.
+- **East Village II** (4315 Scurry St #105, 75204; 2026 townhome, 2/2.5, 1,548 sf, attached 2-car garage) at $3,150; **6151 Oram St #101** (75214; 2BR 1,699 sf, attached garage) at $3,975; **5705 Live Oak St #B** (75206) at $3,250. All are over the ~$2,400 townhome ceiling.
+- Every other HAR row in range was already in an earlier sweep or this log (for example 1100 N Zang #307, 830 N Zang #1303, 2175 Tucker #2102, 4703 Columbia #104, 10030 Garland Rd rows, Las Brisas Hills, Villas of Cottonwood Creek, 270 Legends Dr, 432 Josephine St and 525 Ranch Trl #146), or it was a 1900s–1980s house/fourplex, a 3BR+, or over the cap.
+
+### Gyms and supplement stores
+- **Body Machine Fitness Uptown** (2626 Howell St Ste 110; opened Nov 14, 2026, per its official page) and **JETSET Pilates Uptown** (3220 McKinney Ave) are class studios, the category already turned down. **My Gym Dallas White Rock** (718 N Buckner Blvd) is a children's gym with a Jan 12, 2027 grand opening. None were added.
+- **Crystal Flower Health & Wellness** (Grapevine; herbs, vitamins, red-light therapy), **Lean Kitchen** (Colleyville meal prep; December opening) and **The B-12 Store** (injection kiosks) are not pre-workout specialty stores. HercSupps (Melissa location outside the area; Richardson already mapped), Bemoxie and Redefined Physique (Irving; still only an Instagram "coming soon" post) were already reviewed in this log. No new store was added.
+
+### Notes
+- Dedup: none of the candidates above is on any layer.
+- No property, landlord, agent, gym or store contact, applications, tours, memberships or payments from this pass.
+
 ## 2026-12-05 (America/Chicago) — daily update
 
 Daily pass one day after Dec 4. `git pull` showed main already up to date. This was a lighter sweep than earlier days: web searches for new January-2027 Dallas 2BR garage listings and new independent supplement stores, with results deduped against this changelog and index.html. Plano excluded. Rules unchanged ($2,100 baseline, $2,200 apartment cap incl. mandatory fees, community garage for apartments, private garage for townhomes, 2BR, 1,100 sf+).
