@@ -11,7 +11,7 @@ Sources: HAR rental results (first page per ZIP, through the web fetcher) for 75
 ### Checked and not added (housing)
 - **5016 Bryan St #105** (75206, Bryan Heights; new to this log): 2018 townhome, 2/2.5, 2,103 sf, 3 stories, $2,600 on HAR. Over the ~$2,400 townhome ceiling. Not added.
 - **Dakota at Bishop Arts** (Apartment List, Dec 4): Dylan 1,127 sf from $1,939 and Presley 1,214 sf #1202 $2,199 (Dec 20). Already turned down (detached private garages, not a community parking garage). No change.
-- **Indie Deep Ellum** and **The Willow** (Deep Ellum) were already reviewed; The Willow lists only studios and 1BR on its current page. **UNITi Bishop Arts** is student-style 3x3 / studio stock. Not added.
+- **Indie Deep Ellum** and **The Willow** (Deep Ellum) were already reviewed; the snippet of The Willow's page I read showed priced studio and 1BR rows only (2BR not priced this pass). **UNITi Bishop Arts** is student-style 3x3 / studio stock. Not added.
 - Every other HAR row in range was already in an earlier sweep or this log (for example 1100 N Zang #307, 381 E Greenbriar #1003, 10030 Garland Rd #0203, 4703 Columbia #104, 5618 Lindell #7, 432 Josephine St, 270 Legends Dr, 701 E Main #22107, 408 Santa Fe Trl #61, 525 Ranch Trl #146, 802 Milton Way), or it was a 1900s–1980s house/fourplex, a 3BR+, or over the cap.
 
 ### Gyms and supplement stores
