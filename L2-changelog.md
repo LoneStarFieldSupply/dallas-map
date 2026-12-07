@@ -1,5 +1,27 @@
 # L2 listings changelog
 
+## 2026-12-07 (America/Chicago) — daily update
+
+Daily pass one day after Dec 6. `git pull` showed main at d14abee (the Dec 6 update), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded.
+
+Sources: HAR rental results (first page per ZIP, through the web fetcher) for 75201, 75202, 75203, 75204, 75206, 75208, 75214, 75218, 75219, 75226, 75246, 75056, 75057, 75067, 75001, 75019, 75039 and 75063 (75207 timed out; 75038, 75238 and 76051 were not re-fetched). Rows with 2+ beds, at least 1,100 sf and $1,500–$2,450 were diffed against the saved Nov 28–Dec 6 sweeps, index.html and this changelog. Web searches covered new lease-ups, new gyms and new supplement stores.
+
+**Nothing was added: no housing card, gym or supplement store.** Nothing removed or changed. L2 stays **53**, gyms **96**, supplement stores **63**. housing-photos.js unchanged.
+
+### Checked and not added (housing)
+- **5016 Bryan St #105** (75206, Bryan Heights; new to this log): 2018 townhome, 2/2.5, 2,103 sf, 3 stories, $2,600 on HAR. Over the ~$2,400 townhome ceiling. Not added.
+- **Dakota at Bishop Arts** (Apartment List, Dec 4): Dylan 1,127 sf from $1,939 and Presley 1,214 sf #1202 $2,199 (Dec 20). Already turned down (detached private garages, not a community parking garage). No change.
+- **Indie Deep Ellum** and **The Willow** (Deep Ellum) were already reviewed; The Willow lists only studios and 1BR on its current page. **UNITi Bishop Arts** is student-style 3x3 / studio stock. Not added.
+- Every other HAR row in range was already in an earlier sweep or this log (for example 1100 N Zang #307, 381 E Greenbriar #1003, 10030 Garland Rd #0203, 4703 Columbia #104, 5618 Lindell #7, 432 Josephine St, 270 Legends Dr, 701 E Main #22107, 408 Santa Fe Trl #61, 525 Ranch Trl #146, 802 Milton Way), or it was a 1900s–1980s house/fourplex, a 3BR+, or over the cap.
+
+### Gyms and supplement stores
+- **Star Pilates** (642 Uptown Blvd; launch party Dec 13) is a class studio, the category already turned down. **Sandy Lake CrossFit** (Coppell) is a coached CrossFit box, consistent with earlier CrossFit rejections. BMF Uptown and My Gym White Rock were already reviewed. None added.
+- **Precision Sports Nutrition** (directory listings at 1565 W Main St, Lewisville) now lists its store at 2104 Sadau Ct #106, Denton 76210, outside scope; the Lewisville building's mapped store is Alpha Fuel Nutrition. **Nutrition Ranch** (5805 Saintsbury Dr, The Colony) is a Herbalife shake club, not a pre-workout store. **OrganyLife** (6805 Main St #430, The Colony) has only a directory listing with a toll-free number and no verifiable storefront selection. No new store was added.
+
+### Notes
+- Dedup: none of the candidates above is on any layer.
+- No property, landlord, agent, gym or store contact, applications, tours, memberships or payments from this pass.
+
 ## 2026-12-06 (America/Chicago) — daily update
 
 Daily pass one day after Dec 5. `git pull` showed main at 881d639 (the Dec 5 update), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes, face rent on actual unit rows, Plano excluded.
