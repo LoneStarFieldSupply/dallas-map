@@ -1,5 +1,28 @@
 # L2 listings changelog
 
+## 2026-12-08 (America/Chicago) — daily update
+
+Daily pass one day after Dec 7. `git pull` showed main at 71fb047 (the Dec 7 wording fix), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded.
+
+Sources: HAR rental results (first page per ZIP, through the web fetcher) for 75201, 75202, 75203, 75204, 75206, 75207, 75208, 75214, 75218, 75219, 75226, 75238, 75246, 75001, 75019, 75038, 75039, 75056, 75057, 75063 and 75067 (76051 was not re-fetched). Rows with 2+ beds, at least 1,100 sf and $1,500–$2,450 were diffed against the saved Nov 28–Dec 7 sweeps, index.html and this changelog. Web searches covered new lease-ups and specials, new gyms and new supplement stores.
+
+**Nothing was added: no housing card, gym or supplement store.** Nothing removed or changed. L2 stays **53**, gyms **96**, supplement stores **63**. housing-photos.js unchanged.
+
+### Checked and not added (housing)
+- **South Side Flats** (1210 Botham Jean Blvd, 75215, The Cedars; new to this log): Apartment List (verified Dec 8) shows B3, 2/2, 1,132 sf: #1151 at $1,799 and #1496 at $1,804 total, both available now on 9-month terms. The only January row is #1231, a 912 sf B1. Pets are allowed. Apartment List's FAQ says the community "does not offer parking", so the community-garage rule isn't met. January availability for a 1,100 sf+ unit is also unconfirmed. Not added.
+- **The Arbors of Las Colinas** (1000 San Jacinto Dr, Irving; new to this log): Rentable shows a 1,139 sf 2/2 from $1,549+ (available now, Dec 9, Feb 4, Mar 7) with 6 weeks free by Dec 15. It is a 408-unit garden community with $25/month reserved surface parking and a $45/month washer-dryer rental. There is no community garage, and finishes are below the four reference listings. Not added.
+- **The Banks at Las Colinas** (900 Lake Carolyn Pkwy): aptlocator shows 2BR at 1,117 sf or more from $2,652 (#465), with 1,268–1,307 sf from $2,990, plus 6 weeks free. Over the cap on face rent. Already reviewed in this log. **Modera Trailhead** (7532 E Grand Ave): B01 1,122 sf from $2,850 with up to 8 weeks free. Over the cap on face rent. Not added.
+- **New HAR rows over the cap or below standard:** 4955 Fuller Ct #509 (Irving 75038, 2026, 2BR 1,229 sf, $3,951); 4739 Gretna St #101/#104 (75207, 2026 townhomes, 2BR 1,943 sf, $3,995/$3,950); 5837 Oram St #5 (75206, 2025 townhome, $4,195); 2201 Wolf St #4205 (75201, 1995, $2,665); 10723 Lake Gardens Dr (75218, 1963 multifamily, 1 bath). None added.
+- Every other HAR row in range was already in an earlier sweep or this log (for example 1100 N Zang #307, 381 E Greenbriar #1003, 10030 Garland Rd #0203, 4703 Columbia #104, 432 Josephine St, 5016 Bryan St #105, 6042 Vickery, 251 S Mill St #330, 701 E Main #22107, 270 Legends Dr, 802 Milton Way, 408 Santa Fe Trl #61, 525 Ranch Trl #146 and the Las Brisas Hills / Villas of Cottonwood Creek rows), or it was a 1900s–1980s house/fourplex, a 3BR+, or over the cap.
+
+### Gyms and supplement stores
+- New-gym searches found only out-of-area openings: Absolute Recomp Arlington (Nov 21), Crunch Golden Triangle (Fort Worth) and Women of Strength (Keller). The in-area Absolute Recomp clubs (Las Colinas and Lewisville) are already on the map. OAKFIT (Addison) was already turned down. None added.
+- **Project LeanNation Coppell** (230 N Denton Tap Rd #150) is a meal-prep and coaching store that also sells some supplements, not a pre-workout specialty store. **Fitness Store by Bella & Co.** (Frisco) is outside the area and was already reviewed. BeMoxie Dallas and HercSupps Richardson are already mapped. No new store was added.
+
+### Notes
+- Dedup: none of the candidates above is on any layer.
+- No property, landlord, agent, gym or store contact, applications, tours, memberships or payments from this pass.
+
 ## 2026-12-07 (America/Chicago) — daily update
 
 Daily pass one day after Dec 6. `git pull` showed main at d14abee (the Dec 6 update), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded.
