@@ -1,5 +1,29 @@
 # L2 listings changelog
 
+## 2026-12-09 (America/Chicago) — daily update
+
+Daily pass one day after Dec 8. `git pull` showed main at 1333dd7 (the Dec 8 update), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded.
+
+Sources: HAR rental results (first page per ZIP, through the web fetcher) for 75201, 75202, 75203, 75204, 75206, 75207, 75208, 75214, 75218, 75219, 75226, 75238, 75246, 75001, 75019, 75039, 75056, 75063 and 75067 (75038, 75057 and 76051 were not re-fetched). Rows with 2+ beds, at least 1,100 sf and $1,500–$2,450 were diffed against the saved Nov 28–Dec 8 sweeps, index.html and this changelog. Web searches covered new lease-ups and specials, townhomes with attached garages in the priority areas, new gyms and new supplement stores.
+
+**Nothing was added: no housing card, gym or supplement store.** Nothing removed or changed. L2 stays **53**, gyms **96**, supplement stores **63**. housing-photos.js unchanged.
+
+### Checked and not added (housing)
+- **SaddleBrook Apartments** (5353 Keller Springs Rd, 75248, Far North Dallas by Addison; new to this log): the official floor-plan pages show B2, 2/2, 1,118 sf, at $1,846 for #2424 (Nov 23), #0521 (Dec 29) and #1621 (Jan 8, 2027), and B4, 1,154 sf, at $2,058. Pets are allowed. Every home has a private attached garage, but it is a gated garden-style community with no community parking garage. The finishes (W/D connections, garden tubs, "DSL available") are below the four reference listings. Not added.
+- **3230 Elihu St** (75210, Fair Park; new to this log): a 3-story townhome, 2BR / 3.5 bath, 1,456 sf, attached garage, pets OK, $2,250 (Homefinder only, "available today" since Nov 15). It is outside the mapped areas. It has only one source, a truncated description, no year built and no January date, so it is poorly documented. Not added.
+- **Modera St. Paul** (400 S St Paul St): the 2BR rows of 1,100 sf or more start at #516, 1,154 sf, $2,365 (dallashighriseapartments.com, checked Dec 7), plus $50–$200 for the garage. That is over the cap on face rent, the same result as before. Not added.
+- **Over the townhome ceiling:** 7416 Coronado Ave #18 (75214, 2005, 2BR 1,930 sf, attached 2-car garage, $2,895 on Zillow); 4415 Gennaro St (75204, 2/2.5, attached 2-car garage, $2,850); 2348 Rook Dr (75211, $2,900, already in this log). **Outside scope:** 2925 Spruce Valley Ln #304 (75233, 2026 townhome, $1,900). **Over the cap:** 1801 N Pearl St #2106 (75201, 2BR 1,149 sf, $3,367).
+- **New HAR rows below standard:** 222 N Rosemont Ave B (75208, 1949 multifamily, 1 bath, $2,000); 4405 Jenkins St (The Colony, 1983 house, 1 bath, $1,850). Not added.
+- Every other HAR row in range was already in an earlier sweep or this log (for example 1100 N Zang #307, 10030 Garland Rd #0203, 4703 Columbia #104, 432 Josephine St, 6042 Vickery, 4021 Winter Park Ln, 408 Santa Fe Trl #61, 525 Ranch Trl #146 and the Lochwood / Casa Linda multifamily rows), or it was a 1900s–1980s house or fourplex, a 3BR+, or over the cap.
+
+### Gyms and supplement stores
+- New-gym searches found **Crunch Fitness Lewisville** (former Painted Tree / Bed Bath & Beyond box at Vista Ridge Plaza). Reports from Dec 6–8 describe it as planned, not open. Not added. **The Yard Gym** (Addison) was already turned down. Crunch Golden Triangle (Fort Worth), Women of Strength (Keller), Star Pilates, Body Machine Fitness Uptown and My Gym White Rock were already reviewed. None added.
+- Supplement searches returned only stores already mapped or already reviewed (LUXX, Bemoxie, Ultimate Sport Nutrition, 5 Star, JSN, Nutrition Nation, HercSupps), plus chains and MAN Sports (a brand/lab listing, not a store). Redefined Physique (Irving) still has only an Instagram "coming soon" post. The Colony's new-permit list for the week of Dec 7 has no supplement retailer. No new store was added.
+
+### Notes
+- Dedup: none of the candidates above is on any layer.
+- No property, landlord, agent, gym or store contact, applications, tours, memberships or payments from this pass.
+
 ## 2026-12-08 (America/Chicago) — daily update
 
 Daily pass one day after Dec 7. `git pull` showed main at 71fb047 (the Dec 7 wording fix), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded.
