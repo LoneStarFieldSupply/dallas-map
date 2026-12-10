@@ -1,5 +1,30 @@
 # L2 listings changelog
 
+## 2026-12-10 (America/Chicago) — daily update
+
+Daily pass one day after Dec 9. `git pull` showed main at 7f5cb5e (the Dec 9 update), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded.
+
+Sources: HAR rental results (first page per ZIP, through the web fetcher) for 75201, 75202, 75203, 75204, 75206, 75207, 75208, 75214, 75218, 75219, 75226, 75238, 75246, 75001, 75019, 75038, 75039, 75056, 75057, 75063 and 75067 (76051 was not re-fetched). Rows with 2+ beds, at least 1,100 sf and $1,500–$2,450 were diffed against the saved Nov 28–Dec 9 sweeps, index.html and this changelog. Apartments.com could not be read this pass (the web fetcher timed out; a direct request got a 403), so Apartment List, Zillow and official/manager pages were used instead. Web searches covered new lease-ups and specials, townhomes with attached garages in the priority areas (Downtown, Bishop Arts / Oak Cliff, White Rock), new gyms and new supplement stores.
+
+**Nothing was added: no housing card, gym or supplement store.** Nothing removed or changed. L2 stays **53**, gyms **96**, supplement stores **63**. housing-photos.js unchanged.
+
+### Checked and not added (housing)
+- **Abstract at Design District** (1931 Market Center Blvd, 75207; new to this log): Apartment List (verified Dec 10) shows total prices for B3 Alt1, 2/2, 1,284 sf, at $2,223 (#1401, Feb 18), $2,251 (#1201, Dec 25) and $2,318 (#1301, now), and B3, 1,257 sf, at $2,265 (#3306, Jan 9). Every 2BR row of 1,100 sf or more is over the $2,200 cap. The B2/B2E rows ($2,101–$2,108) are 1,075–1,077 sf, under 1,100 sf. Pets are allowed and "Garage" is listed, but the garage type wasn't confirmed. Special: $500 for move-in by Dec 19. Not added.
+- **1400HiLine** (1400 Hi Line Dr, 75207, Design District high-rise, built 2012; new to this log): Zillow shows a gated parking garage, skyline views and pets allowed, but the 2BR rows are B5 1,436 sf at $3,326 (#815) / $3,516 (#1815) and B11 1,563 sf at $4,415 base, with up to 10 weeks free on 2BR. Over the cap on face rent. Not added.
+- **MAA Addison Circle** (5009 Addison Circle): already on the map (Addison group), so no second pin. For reference, the MAA site today shows 2/2 rows at 1,148 sf from $2,020 and #3600 (1,222 sf, 3rd floor) from $2,070, both available Dec 10, plus a required $18/mo community fee; the multi-level parking garage is listed, and a garage rental is optional from $50/mo. The existing card was not edited.
+- **Benton** (19002 Dallas Pkwy, 75287; new to this log): B3 1,209 sf from $1,830, pets OK, but Apartment List says it "does not offer parking" (no community garage), and it is outside the mapped areas. Not added.
+- **Vance at Bishop Union** (111 W Davis St): Rentable shows 2/2 1,153 sf from $2,396+ face (#2413, #2227, #2615), 4 weeks free by Dec 31. Over the cap on face rent, the same result as before. **Modera St. Paul**: Apartment List now shows 2BR rows of 1,100 sf or more from $2,690 (B06 #303). Over the cap. Not added.
+- **Townhomes in the priority areas:** 805 Melba St B (75208, Bishop Arts; 2015 half duplex, 2/2.5, 1,665 sf, private garage, pets yes, $2,800; new to this log) and 629 N Tyler St #108 ($2,750; already in this log) are over the ~$2,400 townhome ceiling. 7416 Coronado Ave #18 is still $2,895 (already in this log). A locator listing called "White Rock Townhomes" (attached garages, near the Arboretum) doesn't name the property; its description matches Reserve at White Rock, which is already on L2. Not added.
+- **HAR:** the only row in range not seen before was 6134 Llano Ave (75214, 1937 multifamily, 2/2, 1,510 sf, $1,850). It is not apartment-community or townhome stock and has no garage. Not added. Every other HAR row in range was already in an earlier sweep or this log (for example 1100 N Zang #307, 830 N Zang #1303, 2175 Tucker #2102, 10030 Garland Rd #0203, 4703 Columbia #104, 432 Josephine St, 6042 Vickery, 3314 Douglas #205, 251 S Mill St #330, 701 E Main #22107, 408 Santa Fe Trl #61, 2464 Southcourt Cir and the Las Brisas Hills / Villas of Cottonwood Creek rows), or it was a 1900s–1980s house or fourplex, a 3BR+, or over the cap.
+
+### Gyms and supplement stores
+- New-gym searches found only openings already reviewed or out of the area: Crunch Golden Triangle (Fort Worth), Women of Strength (Keller), My Gym White Rock (children's gym, Jan 12, 2027), Davis Gym / True Results (Keller; TDLR renovation filing, finish date June 2027) and Élan Sculpt Club (Frisco; a class studio with a planned Dec 25 opening). **Crunch Fitness Lewisville** (420 E Round Grove Rd, Vista Ridge Plaza) is still a plan; a Dec 6 report gives construction as January–December 2027. None added.
+- Supplement searches returned only stores already mapped or already reviewed (Bemoxie, HercSupps, Redefined Physique, which still has only an Instagram "coming soon" post). **Castle Nutrition** (Hickory Creek; new to this log) has only a Texas sales-tax permit record (first sales date Dec 1, 2026). The record "does not record an opening day or a storefront," it gives no street address without a paywall, and the store is outside the area. No new store was added.
+
+### Notes
+- Dedup: none of the new candidates above is on any layer. MAA Addison Circle is already mapped.
+- No property, landlord, agent, gym or store contact, applications, tours, memberships or payments from this pass.
+
 ## 2026-12-09 (America/Chicago) — daily update
 
 Daily pass one day after Dec 8. `git pull` showed main at 1333dd7 (the Dec 8 update), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded.
