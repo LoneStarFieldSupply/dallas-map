@@ -1,5 +1,53 @@
 # L2 listings changelog
 
+## 2026-12-11 (America/Chicago) — daily update
+
+Daily pass one day after Dec 10. `git pull` showed main at bac4c5c (the Dec 10 update), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded.
+
+Sources: HAR rental results (first page per ZIP, through the web fetcher) for 75201, 75203, 75204, 75206, 75207, 75208, 75214, 75218, 75219, 75226, 75001, 75019, 75039, 75056, 75063 and 75067. 75238 timed out; 75202, 75246, 75038, 75057 and 76051 were not re-fetched. A direct request to HAR got a 403. Rows with 2+ beds, at least 1,100 sf and $1,500–$2,450 were diffed against the saved Nov 25–Dec 10 sweeps, index.html and this changelog. Web searches covered new lease-ups and specials, Downtown / Deep Ellum building rent lists (rentbeagle, Dec 9), new gyms and new supplement stores. Official property pages and Greystar fee data were used to check candidates.
+
+**Added: 1 housing card (L2 Amelia at Farmers Market). No gym or supplement store added.** Nothing removed or changed. L2 goes from 53 to **54**; gyms stay **96** and supplement stores **63**. housing-photos.js has one new key, `L2|Amelia at Farmers Market`.
+
+### Added (housing)
+1. **Amelia at Farmers Market** — 999 S Harwood St, Dallas 75201 (Farmers Market District / Downtown; built 2019, about 298 units, mid-rise; Greystar). New to this log and the map.
+   - Official availability (ameliaatfarmersmarket.com B2 page, Dec 11): B2, 2/2, 1,139 sf, **#101 (floor 1) at $2,096.56 Total Monthly Leasing Price** (base $1,873), available now.
+     - #120: $2,247.56, available now. Over the cap.
+     - #350: $2,381.56, available Feb 7, 2027. Over the cap.
+   - Fees: the official total includes all mandatory monthly fees. brightplace's copy of the Greystar fee table lists them as $223.56/mo: internet $75, **reserved garage parking $75**, vehicle registration $10, community amenity $25, doorstep trash $28, trash admin $3, pest control $5, stormwater admin $2.56. That matches the official total exactly, so the garage space is already inside the $2,096.56.
+   - Extra costs: pet rent $25/mo (about $2,121.56 with Lucy) and metered utilities. One-time: $75 application fee, $200 admin fee, deposit from $150.
+   - Special: none shown on the official floor-plan pages. Prices above are face rent.
+   - January: **not confirmed.** #101 shows as available now, so ask whether it can be held for a January start.
+   - Not used: B1 1,044 sf (under 1,100 sf) and B3 1,173 sf at $2,225.56 (over the cap).
+   - Parking type: community parking garage. The official FAQ describes a "gated multi-level attached parking garage" where all spaces are reserved at an added monthly cost. The aerial was not used to confirm it.
+   - Pets: official policy is pet-friendly, $500 one-time fee, $25/mo per pet, $20–$30/yr screening fee. Breed restrictions apply; ask the leasing team.
+   - Quality: official finishes include quartz counters, three cabinet schemes, side-by-side refrigerators, soft-close cabinets, tile backsplash, walk-in showers, built-in closets, NEST thermostats and in-unit W/D. Amenities include a 5th-floor rooftop infinity pool and sky lounge with downtown views, a second courtyard pool, coworking and a golf simulator. Official gallery photos (real photography) show white flat-panel cabinets, subway tile, stainless appliances and wood-look floors, in line with the selected listings.
+   - Views: an official gallery photo shows a skyline view from an upper-floor unit. #101 is on the 1st floor, so no view is claimed for it.
+   - Reviews: brightplace 4.2/5 from 200+ reviews (maintenance 4.2, management 4.2, building quality 2.9). Complaints cover hallway and elevator cleanliness, pet waste, some roach reports, garage-gate and entry security, and fees, with some saying service slipped after Greystar took over in fall 2025. These are flagged on the card. The overall rating is well above the 3.4 that got Alesio turned down.
+   - Walkability: Walk Score 93, Transit 77, Bike 72 (walkscore.com). Directly across from the Dallas Farmers Market (official FAQ).
+   - Distances (straight-line, no routed times): The Griffin about 0.9 mi; Planet Fitness Columbia Ave and LA Fitness N Haskell about 2.0 mi each; Hunger in the Wild about 2.6 mi; Luxx Sports Nutrition about 3.3 mi. On-site 24-hour fitness center; drive to an outside serious gym.
+   - Pin: Esri PointAddress for 999 S Harwood St, 32.7770468, -96.791114 (score 100). The Nominatim hit (32.7771517, -96.7905698) is a point on the S Harwood St road way about 55 m east, so it was not used.
+   - Photo: official gallery kitchen photo ("unit kitchen"), labeled as not unit #101. The official B2 kitchen image is a rendering, so it was not used.
+   - Sources: [official B2 plan](https://ameliaatfarmersmarket.com/floorplans/b2/), [floor plans](https://ameliaatfarmersmarket.com/floorplans/), [amenities](https://ameliaatfarmersmarket.com/amenities/), [FAQ (parking)](https://ameliaatfarmersmarket.com/faqs/), [gallery](https://ameliaatfarmersmarket.com/gallery/), [brightplace fee table/reviews](https://www.brightplace.ai/property/tx/dallas/amelia-farmers-market/units/392ea015-b269-4f8f-8a78-93ca1484f60d), [Walk Score](https://www.walkscore.com/score/amelia-at-farmers-market-dallas).
+   - Commute: ~18 min est. from 10.5 mi straight-line to Tower 909 (same 1.72 min per straight-line mile ratio). Not a live driving time.
+   - Reason: a 2019 Downtown garage community. An officially priced 1,139 sf 2BR comes in under the $2,100 baseline all-in, including mandatory fees and the reserved garage space, and the finishes match the reference listings. January availability and the review concerns need a call.
+
+### Checked and not added (housing)
+- **Eleven10 at Farmers Market** (1110 S Cesar Chavez Blvd, 75201; IRT Living; new to this log). Third-party rows put a 2/2 1,311 sf unit at about $1,945–$2,065: #1003 available now; #4003 available Dec 28 at $2,004 (Rentable), $2,057 (Rentable snippet) or $2,065 (predict.rent). 2/2 1,165 sf #4076 is about $1,933, available now; the January row #4002 is 1,090 sf. The official IRT page lists garage parking available, a 1 Gig Wi-Fi package, and pets at $400 plus $30/mo. It doesn't show prices, the mandatory fee total or the garage cost, and third-party parking figures conflict ($0 community garage vs $50 assigned). The rows aren't documented well enough against the cap. Not added this pass; worth re-checking if official pricing can be read.
+- **Amelia** B1/B3 rows: see above (under 1,100 sf or over the cap).
+- **Modera St. Paul**: 2BR of 1,100 sf or more is still from $2,490 (#303, dallashighriseapartments.com, Dec 9). Over the cap. **Indie Deep Ellum**: Zillow shows 2BR from $2,010+ with up to 1.5 months off through Dec 15. The 1,109 sf B3 was already shown over the cap with garage (Dec log). Not added.
+- **HAR, new rows:** 244 Turnberry Ln, Lewisville 75067 (2005 townhome, **3BR**, 1,850 sf, $2,295; a far-suburban townhome with no detail page or garage/pet facts read). 5519 East Side Ave, 75214 (1985 multifamily, 2/2, 1,848 sf, $2,250; over the cap, no garage stated). 3788 Vitruvian Way K1, Addison (1971 townhome, 3BR, $2,500; over the ~$2,400 ceiling). None added.
+- Every other HAR row in range was already in an earlier sweep or this log (for example 1100 N Zang #307, 4703 Columbia #104, 10030 Garland Rd #0203, 6042 Vickery, 5016 Bryan St #105, 222 N Rosemont Ave B, 6134 Llano Ave, 4405 Jenkins St, 4021 Winter Park Ln, 1920 Argyle Ln, 802 Milton Way and the Lochwood / Casa Linda multifamily rows), or it was a 1900s–1980s house or fourplex, a 3BR+, or over the cap.
+
+### Gyms and supplement stores
+- New-gym searches returned only items already reviewed or out of the area. Crunch Fitness Lewisville (Vista Ridge Plaza) is still a filing, with construction January–November/December 2027. The Yard Gym (Addison; TDLR completion date Dec 22, 2026, no opening confirmed) was already turned down. Crunch Golden Triangle is in Fort Worth. **Be Fit Modern Pilates** (6761 N MacArthur Blvd #140, Irving; TDLR inspection complete) is a class studio, not an open gym. None added.
+- **Real Steel Gym** (4570 Brass Way, Redbird / far south-west Dallas) came back up. A search snippet of its homestead page describes 3,500 sf of free weights, 24/7 member access and $40/mo, and a do214 piece (Oct 22, 2026) lists it. The official page could not be read in full (a direct request was blocked, and the web fetcher returned only the title and phone), and it gives zip 75233 in one place and 75236 in another. It is also well outside the mapped areas. Left off as on the earlier pass.
+- Supplement searches returned only stores already mapped or already reviewed (Alpha Fuel Nutrition, BeMoxie Dallas, HercSupps, Nutrition Nation, Fitness Store by Bella & Co.). HercSupps of Melissa and the Nutrition Nation Camp Bowie store are outside the area. No new independent store was found.
+
+### Notes
+- Dedup: Amelia at Farmers Market and Eleven10 appeared only as names in the Nov 28 BP list (`bp_dallas.txt`) and were never reviewed or mapped. Nothing else above is on any layer.
+- Validation: all 3 inline scripts and housing-photos.js parse. L2 has 54 entries, and the first 53 are byte-identical to the previous version. Gyms (96) and supplement stores (63) are unchanged. Headless Chrome loads the page with no script errors and draws 230 marker icons (229 before).
+- No property, landlord, agent, gym or store contact, applications, tours, memberships or payments from this pass.
+
 ## 2026-12-10 (America/Chicago) — daily update
 
 Daily pass one day after Dec 9. `git pull` showed main at 7f5cb5e (the Dec 9 update), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded.

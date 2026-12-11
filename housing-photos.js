@@ -755,5 +755,16 @@ window.HOUSING_PHOTOS={
     "checked": "2026-11-28",
     "linkType": "gallery",
     "note": "The image file name identifies 200 W Commerce St unit 443. Its floor plan is not stated, and 443 is not one of the listed units (#347, #356, #237). Some other official photos of unit 255 are labeled virtually staged."
+  },
+  "L2|Amelia at Farmers Market": {
+    "src": "https://ameliaatfarmersmarket.com/assets/images/cache/OTM8064-Edit1-35d851f1b79571e07de9cf819c63427c.jpg",
+    "alt": "Amelia at Farmers Market apartment kitchen with white flat-panel cabinets, white subway-tile backsplash, stainless appliances and wood-look floors",
+    "kind": "model",
+    "caption": "Official gallery photo of a furnished apartment kitchen, not unit #101",
+    "gallery": "https://ameliaatfarmersmarket.com/gallery/",
+    "credit": "Amelia at Farmers Market (official site)",
+    "checked": "2026-12-11",
+    "linkType": "gallery",
+    "note": "From the official gallery's 'Your Home' set (captioned 'unit kitchen'). The unit and floor plan are not identified. The gallery also has a B2 kitchen image, but it is a rendering, so it was not used."
   }
 };
