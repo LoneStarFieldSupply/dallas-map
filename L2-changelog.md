@@ -1,5 +1,41 @@
 # L2 listings changelog
 
+## 2026-12-12 (America/Chicago) — daily update
+
+Daily pass one day after Dec 11. `git pull` showed main at d3bad92 (the Dec 11 update), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded.
+
+Sources: HAR rental results (first page per ZIP, through the web fetcher; a direct request got a 403 again) for 75201, 75202, 75203, 75204, 75206, 75207, 75208, 75214, 75218, 75219, 75226, 75246, 75001, 75019, 75038, 75056, 75057, 75063 and 75067. 75039 timed out; 75238 and 76051 were not fetched. Rows with 2+ beds, at least 1,100 sf and $1,500–$2,450 were diffed against the saved Nov 28–Dec 11 sweeps, index.html and this changelog. Apartments.com was readable through the web fetcher this pass (used for Eleven10's fee table). Official pages and the official SightMap unit feed were used to check candidates. Web searches covered new Oak Cliff / Downtown lease-ups, new gyms and new supplement stores.
+
+**Added: 1 gym (JOHN REED Fitness, Dallas / Preston Center, chain walk-in gym layer). No housing card and no supplement store added.** Nothing removed or changed. L2 stays **54**; gyms go from 96 to **97**; supplement stores stay **63**. housing-photos.js is unchanged.
+
+### Added (gym)
+1. **JOHN REED Fitness (Dallas / Preston Center)** — 8335 Westchester Dr Suite 40, Dallas 75225. Chain (gray "Chain walk-in gyms" layer).
+   - Official club page (us.johnreed.fitness/clubs/dallas-tx, Dec 12): 30,000 sq ft club with free weights, racks ("Rack City"), machine and functional strength training, cardio, a cycling room and a group-fitness room. Hours Monday–Sunday 5AM–12AM. Membership prices are not on the club page, so none are listed.
+   - Large chain club with live DJs and nightclub lighting, not a hardcore lifting gym. It was not on any layer or in this log. The nearest mapped gym/studio pin is about 1.8 km away (BE Fit Modern Pilates, a studio).
+   - Not a new opening: a Feb 22, 2022 PR Newswire release announced the opening at this address.
+   - Pin: OpenStreetMap/Nominatim match for 8335 Westchester Dr, 32.8645677, -96.8067804 (the Preston Center building OSM tags with Target and CVS at 8335). Suite 40's exact position inside the building is not mapped. Exa's place point (32.864497, -96.807469) is about 65 m west and was not used.
+
+### Checked and not added (housing)
+- **Eleven10 at Farmers Market** (1110 S Cesar Chavez Blvd, 75201; IRT Living; built 2015). Re-checked because the Dec 11 blocker (no official price, fee total or garage cost) is now resolved:
+  - The official SightMap unit feed embedded on irtliving.com, Dec 12: 2F-1, 2/2, 1,311 sf. **#1003 (floor 1) $1,953, available now, but that price is for a 15–16-month lease.** The same feed's lease-term table prices #1003 at **$2,164 for 12 months** ($2,008 for 14, $2,085 for 13). #4003 (floor 4) $2,012, available Dec 28. #2003 $1,997, available Feb 13, 2027. 2C 1,174 sf #1074 $1,960. 2A rows are 1,090 sf (under 1,100).
+  - January: the official online-leasing start-date list lets #1003 start through Jan 11, 2027 and #4003 start Jan 1–27, 2027. Prices and dates can change.
+  - Fees (Apartments.com, community-provided, Dec 12): community fee $18, valet trash $30, pest control $5 and internet $65 = **$118/mo required**. "Garage Lot" parking fee $35/mo per vehicle. Dogs: $400 one-time fee, $30/mo, $0 deposit, breed restrictions (the official page shows the same $400 / $30). Admin fee $175, move-in fee $275, $75 application fee (the official banner currently advertises a $0 application fee and $100 to hold).
+  - Math: #1003 = $1,953 + $118 + $35 garage = **$2,106 on the 15–16-month term** ($2,136 with Lucy). On a 12-month lease it is about $2,317, over the cap. #4003 ≈ $2,165 + pet.
+  - **Not added on quality:** official gallery photos show espresso/dark-brown shaker cabinets with white counters and a glass-tile backsplash, a 2015-era finish package below Maple District Lofts / The Griffin / 4539 Cedar Springs. Dark cabinets are what kept Arrive West End off as a near-miss. Apartments.com renter rating is 3.6 (24 reviews). The only in-budget price also needs a 15–16-month lease. Best remaining Farmers Market fallback if quality rules relax.
+- **Oakhouse** (900 E Colorado Blvd, 75203; new to this log): official floor-plan page (prices include all mandatory monthly fees). Market-rate 2BRs of 1,100 sf or more: only B6, 1,292 sf at **$2,429.35**, over the cap. Other priced 2BRs are 842–1,083 sf. The official amenities page lists a parking garage with 15 EV chargers and a sky lounge with downtown views. Some rows are P8 (income-restricted Essential Housing). Not added.
+- **Loma** (909 E Colorado Blvd, 75203; 370-unit mixed-income mid-rise; new to this log): the official site says "now leasing", lists 2BR at 848–1,365 sf, a parking garage and a sky lounge with downtown views, but publishes no unit rows or prices (its /floorplans/ link returns 404). City permits were still being filed in Nov 2026. Under-documented. Re-check when unit pricing appears.
+- **2504 State St #5, 75201** (new HAR row, $1,950): 1BR, 750 sf (Coldwell Banker / BHHS). Not 2BR.
+- **New HAR rows:** 5917 E University Blvd #216, 75206 (1964 condo, 2/2, 1,118 sf, $2,050; 1960s condo with no garage stated). 224 Samuel Blvd #5, Coppell (1984 condo, 2/2.5, 1,329 sf, $2,200; over the baseline, and a 1980s suburban condo). 4402 Tophill Ln, Irving 75038 (1973, 2/2, 1,150 sf, $1,650; 1970s condo). 9432 Penny Ln, Irving 75063 (1986 single-family, 2/2, 1,446 sf, $2,295; over the cap, not a townhome). 301 Lily Ln, Lewisville 75057 (3BR). 1717 Glen Hollow Cir, Lewisville and 2406 Manchester Dr, Coppell (4–5BR houses). None added.
+- Every other HAR row in range was already in an earlier sweep or this log (e.g. 222 N Rosemont Ave B, 1100 N Zang #307, 4703 Columbia #104, 10030 Garland Rd #0203, 5519 East Side Ave, 6134 Llano Ave, 5016 Bryan St #105, 244 Turnberry Ln, 1920 Argyle Ln, 130 Barrington Ln, the Las Brisas / Villas of Cottonwood Creek rows and the Lochwood / Casa Linda multifamily rows), or it was an older house or fourplex, a 3BR+, a 1BR, or over the cap.
+
+### Gyms and supplement stores
+- **Legends Fit Dallas** (2600 W Mockingbird Ln, 75235; new to this log): the official site confirms the address, 24/7 member access, staffed hours (Mon–Thu 11AM–7PM, Fri 6–11AM) and a $15 day pass. Its equipment copy is generic ("top-tier equipment") with no Dallas equipment list, and the classes and childcare are Rockwall-only. HQ Supps lists it as a retailer, but there is no store catalog. Left off, the same standard used for Oak Cliff Muscle Factory and Real Steel Gym.
+- Supplement searches returned only stores already mapped or already reviewed (Alpha Fuel, Ultimate Sport Nutrition, Bemoxie, HercSupps, Total Nutrition, Luxx, Nutrition Nation, Nutrishop, Supplement Superstores). The HQ Supps retailer list adds IronBar Athletics (Grand Prairie), a gym listing, not a store. No new independent store with a documented in-store pre-workout selection was found.
+
+### Notes
+- Validation: all 3 inline scripts and housing-photos.js parse. L2 still has 54 entries. D.gyms is 97 (64 chain), with the first 96 unchanged. Supplement stores stay 63. Headless Chrome loads old and new pages with no script errors and the same 225 default-visible marker icons (the new pin is in the chain layer, which is off by default).
+- No property, landlord, agent, gym or store contact, applications, tours, memberships or payments from this pass.
+
 ## 2026-12-11 (America/Chicago) — daily update
 
 Daily pass one day after Dec 10. `git pull` showed main at bac4c5c (the Dec 10 update), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded.
