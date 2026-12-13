@@ -1,5 +1,34 @@
 # L2 listings changelog
 
+## 2026-12-13 (America/Chicago) — daily update
+
+Daily pass one day after Dec 12. `git pull` showed main at dd61e4a (the Dec 12 update), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded.
+
+Sources: HAR rental results (first page per ZIP, through the web fetcher; a direct request got a 403 again) for 75201, 75202, 75203, 75204, 75206, 75207, 75208, 75214, 75218, 75219, 75226, 75238, 75246, 75001, 75019, 75038, 75039, 75056, 75057, 75063 and 75067 (76051 not fetched). Priority townhome ZIPs (75208, 75203, 75202, 75214, 75218, 75226) were fetched first. Rows with 2+ beds, at least 1,100 sf and $1,500–$2,450 were diffed against the saved Nov 28–Dec 12 sweeps, index.html and this changelog. Official sites and their SightMap unit feeds were used for The Gilman and Lumen; Apartment List and the official site for Copper Bishop Arts. Web searches covered new lease-ups, priority-area townhomes, new gyms and new supplement stores.
+
+**Nothing was added: no housing card, gym or supplement store.** Nothing removed or changed. L2 stays **54**, gyms **97**, supplement stores **63**. housing-photos.js unchanged.
+
+### Checked and not added (housing)
+- **The Gilman** (4955 Fuller Ct, Irving 75038, Las Colinas; Rosewood/Barings, Kairoi; new 370-unit mid-rise, leasing since Sept 2026; new to this log): official SightMap feed, Dec 13. Cheapest 2BR is B1 1,118 sf #372 at **$3,372 base / $3,538 with the feed's $166 monthly fees** (available Jan 29). All 2BR rows (B1–B10, 1,110–1,393 sf) run $3,372–$4,260 base. Far over the cap. (The HAR row 4955 Fuller Ct #509 at $3,951 is the same building, B9 1,229 sf.)
+- **Lumen** (515 Promenade Pkwy, Irving 75039, Las Colinas; new lease-up; new to this log): official SightMap feed, Dec 13. Cheapest 2BR is B3 Alt 1, 1,275 sf, #110 at **$2,539 base / $2,625 with $86 fees** on a 13-month term. Other 2BRs $2,571–$3,715 base. Over the cap.
+- **Copper Bishop Arts** (505 W 8th St, 75208; new to this log): Apartment List (Dec 12) lists only studio/1BR rows (1BR up to 1,056 sf), with "up to 12 weeks free." The only 2BR plan on the official site is B1, 2/2, 1,240 sf; brightplace shows B1 #N1402 last listed at $3,079 (July 2026) and no 2BR available now. Official FAQ: garage and tuck-under spaces, fees may apply. Not added (no 2BR available, and the last 2BR price was over the cap).
+- **Loma** (909 E Colorado Blvd, 75203): re-checked. The site still has no unit rows or prices (/floor-plans/ is a "page not found"). Still under-documented.
+- **Bishop Modern** (217 Melba St, 75208; new to this log): 1BR / 1BR+study only (701–1,020 sf, from $2,069). No 2BR.
+- **Cabana Design District** (899 N Stemmons Fwy, 75207): official page, 2BR from $2,963. Over the cap.
+- **Deep Ellum Lofts**: official availability shows #F301 (D4, 1,172 sf, $1,868–$2,349, Jan 31) labeled a studio, not a 2BR.
+- **Priority townhomes rechecked:** 7416 Coronado Ave #18 ($2,895), 805 Melba St B ($2,800) and 427 W 10th St #101 ($2,795, furnished) are still over the ~$2,400 townhome ceiling (already in this log). 6121 Oram St A (75214, 2005 end-unit townhome, 2/2.5, 1,228 sf, attached 2-car garage, $2,895; in the saved HAR 75214 sweeps above the price filter, first named here) is over the ceiling too. 10030 Garland Rd #2101 (75218, 2023, 2/2.5, 1,503 sf, $2,699; new HAR row) is over the ceiling too. 2201 Wolf St #4205 (75201, 1995, 2/2, 1,498 sf, $2,665) is under contract and over the ceiling.
+- **New HAR rows:** 11329 Wyatt St (75218, 1958 duplex, 2/1, 1,200 sf, $1,800) and 10004 Olmos Dr (75218, 1958 duplex, 2/1, $1,650) are 1950s duplexes below the reference finish level. 1200 Main St #1413 (75202, 1974 condo, 2/2, 1,454 sf, $3,300) is over the cap. 4414 Westminster Dr, Irving 75038 (1973 condo, 2/1.5, 1,150 sf, $1,750) is a 1970s condo like 4402 Tophill Ln (turned down Dec 12). 555 Via Amalfi #210, Irving 75039 (2008, 2/2.5, 2,147 sf, $2,950) is over the ceiling. 4301 Keys Dr, The Colony (1984) and 1249 Marchant Pl, Lewisville (1999) are 3BR single-family houses. None added.
+- Every other HAR row in range was already in an earlier sweep or this log (e.g. 222 N Rosemont Ave B, 1100 N Zang #307, 830 N Zang #1303, 4703 Columbia #104, 5519 East Side Ave, 6134 Llano Ave, 5917 E University #216, 224 Samuel Blvd #5, 9432 Penny Ln, 244 Turnberry Ln, 251 S Mill St #330, the Las Brisas / Villas of Cottonwood Creek rows and the Lochwood / Casa Linda multifamily rows), or it was an older house or fourplex, a 3BR+, a 1BR, or over the cap.
+
+### Gyms and supplement stores
+- **Body Mountain** (120 Express St, Dallas 75207, Design District; new to this log): the official site (bodymountain.com) confirms the address and hours (Mon–Fri 9AM–10PM regular, 5–9AM by appointment; Sat 9AM–2PM; Sun closed). It is built around personal training, group classes and online programs. Its Facebook page says "Open Gym", but the site gives no open-gym pricing or equipment list. Left off, the same standard used for training studios and for Legends Fit.
+- **Redefined Physique** (1000 N Belt Line Rd #109, Irving): the official site and Fresha show an online coaching and massage business. The supplement store is still only an Instagram "coming soon" post. No storefront selection evidence. Not added.
+- Other supplement results were stores already mapped or already reviewed (LUXX, Bemoxie, HercSupps, JSN, Nutrition Nation, the HQ Supps retailer list) or GNC/Vitamin Shoppe chain pages. No new independent store with a documented in-store pre-workout selection was found.
+
+### Notes
+- Dedup: none of the candidates above is on any layer.
+- No property, landlord, agent, gym or store contact, applications, tours, memberships or payments from this pass.
+
 ## 2026-12-12 (America/Chicago) — daily update
 
 Daily pass one day after Dec 11. `git pull` showed main at d3bad92 (the Dec 11 update), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded.
