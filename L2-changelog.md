@@ -1,5 +1,27 @@
 # L2 listings changelog
 
+## 2026-12-15 (America/Chicago) — daily update
+
+Daily pass one day after Dec 14. `git pull` showed main at 55ad177 (the Dec 14 update), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded.
+
+Sources: HAR rental results (first page per ZIP, through the web fetcher; a direct request got a 403 again) for 75201, 75202, 75203, 75204, 75206, 75207, 75208, 75214, 75218, 75219, 75226, 75238, 75246, 75001, 75019, 75038, 75039, 75056, 75057, 75063 and 75067 (76051 not fetched). Priority townhome ZIPs (75208, 75203, 75202, 75214, 75218, 75226) were fetched first. Rows with 2+ beds, at least 1,100 sf and $1,500–$2,450 were diffed against the saved Nov 28–Dec 14 sweeps, index.html and this changelog (today's saved pages are in `dm-notes/1215/`). Apartments.com could not be read this pass (the web fetcher timed out; a direct request got a 403). Listing-syndication pages (Coldwell Banker, Weichert, Realty Texas, RentHop) and official floor-plan pages were used to check candidates. Web searches covered new lease-ups, priority-area townhomes, new gyms and new supplement stores.
+
+**Nothing was added: no housing card, gym or supplement store.** Nothing removed or changed. L2 stays **54**, gyms **97**, supplement stores **63**. housing-photos.js unchanged.
+
+### Checked and not added (housing)
+- **1504 Barbara Dr** (Park Lane Townhomes, Lewisville 75067; MLS 21454726, listed Dec 14; new to this log): 3/2.5 townhome, 1,478 sf, $2,100/mo, attached 1-car rear-entry garage, 1999 build, available Dec 15, 2026. Listing photos show a freshly painted, updated interior (LVP/laminate floors, dark-cabinet kitchen with stainless appliances, new bath vanities). It meets price, size and garage. But the MLS pet field reads only "Pets Allowed: Call" with "Restrictions: Animals", and RentHop notes no pets were specified. Because pets aren't confirmed, it wasn't added. It's also a far-suburban 1999 resale (low priority under the townhome focus). Worth re-checking if a later syndication confirms dogs are allowed.
+- **Aura Main Street** (400 W Main St, Lewisville 75057; new to this log): official site and Rentable, Dec 15. 2BR plans B1.0 (1,003 sf, $2,316+ total) and B2.0 (1,066 sf, from $2,140 base / $2,261+ total) are under 1,100 sf. The 1,254 sf plan is $2,310–$2,525 and the 1,284 sf unit #5013 is $2,435. Over the cap.
+- **Priority townhomes rechecked:** 701 N Lancaster Ave #105/#106 (2026 new build, 3/3.5, 1,941–1,965 sf, attached 2-car garage, skyline rooftop deck) and 512 N Lancaster St #10/#14 are $2,990–$3,150, over the ~$2,400 townhome ceiling. 2376 Longhorn St #C (White Rock area, $3,590) is also over. Reserve at White Rock (already on L2) official floor plans show B1 TH (2/2.5, 1,211 sf) from $1,905 and B2 TH (1,432 sf) from $2,140. It's already mapped, so no second pin.
+- **HAR rows:** the diff found only three rows not seen before. 1504 Barbara Dr is covered above. 11503 Flamingo Ln (75218; 1951 single-family 3BR, 1,153 sf, $1,899) is older house stock with no garage shown. 11312 Lanewood Cir (75218; $2,600) and 309 Aveen Path (Lewisville; 4BR single-family, $2,435) are over the cap. 607 Cobblestone Ln (Terraces of Las Colinas, 2BR townhome, 1,825 sf, $2,600) is over the ceiling too. Every other in-range HAR row was already in an earlier sweep or this log, or it was an older house or fourplex, a 1BR, under 1,100 sf, or over the cap.
+
+### Gyms and supplement stores
+- New-gym results were out of area or already reviewed: the Crunch Golden Triangle opening (Fort Worth), Pilates Addiction East McKinney, Women of Strength (Keller), Star Pilates (already reviewed) and Club Pilates North (Collin County filing, already reviewed). None added.
+- Supplement results were stores already mapped or already reviewed (5 Star Nutrition Dallas, HercSupps, Total Nutrition, GNC). Redefined Physique (Irving) is still only an Instagram "coming soon" post. Sculpt Fly Fitness & Nutrition is still only a sales-tax permit with a Mar 1, 2027 first sales date. **Herbal Solutions** (3224 S Westmoreland Rd, 75233; new to this log) is an herbal/natural-remedy store, with no evidence of a pre-workout or sports-supplement selection. CBD shops in the results are not supplement stores under his standard. No new store was added.
+
+### Notes
+- Dedup: none of the candidates above is on any layer, except Reserve at White Rock (L2), as noted.
+- No property, landlord, agent, gym or store contact, applications, tours, memberships or payments from this pass.
+
 ## 2026-12-14 (America/Chicago) — daily update
 
 Daily pass one day after Dec 13. `git pull` showed main at ef7dd96 (the Dec 13 update), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded.
