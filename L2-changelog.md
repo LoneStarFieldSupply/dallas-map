@@ -1,5 +1,59 @@
 # L2 listings changelog
 
+## 2026-12-16 (America/Chicago) — daily update
+
+Daily pass one day after Dec 15. `git pull` showed main at d6de6da (the Dec 15 update), with no newer commits. Rules unchanged: January 2027 move, 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded. New standing rule from Dec 15 applied: prices only from the property's own website or official availability page, or for individually owned townhomes the listing agent/MLS listing itself. Aggregators were used only to discover candidates.
+
+Sources: HAR rental results (first page per ZIP, through the web fetcher; direct requests, headless Chrome and headed Playwright all got a 403) for 75201, 75202, 75203, 75204, 75206, 75207, 75208, 75214, 75218, 75219, 75226, 75238, 75246, 75001, 75019, 75038, 75039, 75056, 75057, 75063, 75067 and 76051. Priority townhome ZIPs (75208, 75203, 75202, 75214, 75218, 75226) were fetched first. Rows with 2+ beds, at least 1,100 sf and $1,500–$2,450 were diffed against the saved Nov 28–Dec 15 sweeps, index.html and this changelog (today's saved pages are in `dm-notes/1216/`). The Nov 28 BrightPlace Dallas list was re-checked for communities that were only named, never reviewed. Web searches covered new lease-ups, priority-area townhomes, new gyms and new supplement stores. Official property pages and Greystar fee data were used to verify the candidates.
+
+**Added: 1 housing card (L2 Seville Uptown) and 1 gym (Recess Fitness Club, Mockingbird). No supplement store added.** Nothing removed or changed. L2 goes from 54 to **55**; gyms from 97 to **98** (64 chain, 34 independent); supplement stores stay **63**. housing-photos.js has one new key, `L2|Seville Uptown`.
+
+### Added (housing)
+1. **Seville Uptown** — 2626 Reagan St, Dallas 75219 (Oak Lawn / Uptown, just west of the Dallas North Tollway near the Katy Trail; built 2006, 3 buildings, 4 stories, 363 units; Greystar). It appeared only as a name in the Nov 28 `bp_dallas.txt` list and had never been reviewed or logged.
+   - Official availability (sevilleuptown.com floor-plan pages, Dec 16, 12-month term): B1 Classic 2/2, 1,128 sf, **#0214 (floor 2) at $2,030 Total Monthly Leasing Price** (base $1,992), available Dec 22, 2026. B4 Classic 2/2, 1,202 sf: **#0137 (floor 1) at $2,115** and **#0225 (floor 2) at $2,145**, both available now.
+   - Fees: the official total includes all mandatory monthly fees. Greystar fee data on the property's Greystar page lists Parking at $50/mo as an optional add-on, so with a garage space: about $2,080, $2,165 and $2,195. All are under the $2,200 cap, and #0214 is also under the $2,100 baseline.
+   - Extra costs: pet rent $20/mo, usage-based water/sewer and electric, renters insurance. One-time: $75 application fee, $250 admin fee, $250 deposit.
+   - Special: none shown on the official floor-plan pages. Aggregators advertise "up to 4 weeks free", which is not confirmed officially. Prices above are face rent.
+   - January: **not confirmed.** #0214 shows Dec 22 and the other two show available now, so ask whether one can be held for a January start.
+   - Not used: B1 Renovated 1,126 sf at $2,184–$2,204, B4 Renovated 1,202 sf at $2,360 and B2 Renovated 1,346 sf at $2,441. All are over the cap once the $50 parking is added, or on their own.
+   - Parking type: community parking garage. The official FAQ mentions controlled access to a covered parking garage, the amenities list marks the garage "select units only", and the official gallery shows the gated garage entrance.
+   - Pets: the official FAQ says the community is pet-friendly and "welcomes furry friends". Greystar fee data: $400 one-time pet fee, $20/mo pet rent, $28/yr pet registration. The official site says to contact leasing for current pet policies and restrictions, so breed rules need confirming. For Lucy (ESA), ask for an assistance-animal accommodation; approval is not assumed.
+   - Quality: official finishes include quartz or granite counters, stainless appliances, wood-style floors, 10-foot ceilings, walk-in closets and private patios or balconies (select units). Official gallery photos show gray shaker cabinets, white counters, stainless appliances and wood-look floors, in line with the selected listings. The "Classic" units may have older finishes than the "Renovated" ones, so ask which package the listed units have.
+   - Views: the amenities list says "stunning city views" for select homes. No view is claimed for the listed units (floors 1–2).
+   - Reviews: RentCafe 4.5/5 from 39 reviews; Loc8NearMe 3.9 from 106 reviews.
+   - Walkability: Walk Score 91 (walkscore.com, 2626 Reagan St). The Greystar page shows Transit 59 and Bike 65. Steps from the Katy Trail (official).
+   - Distances (straight-line, no routed times): The Vitamin Shoppe (Lemmon Ave) about 0.6 mi; Equinox about 1.0 mi; Hunger in the Wild about 1.1 mi; LA Fitness (N Haskell Ave) about 1.4 mi. On-site 24/7 fitness center.
+   - Pin: Esri PointAddress for 2626 Reagan St, 32.8071403, -96.813793 (score 100).
+   - Photo: official gallery kitchen photo, labeled as not unit #0214, #0137 or #0225 and not identified as Classic or Renovated.
+   - Sources: [official floor plans](https://sevilleuptown.com/floorplans/), [amenities](https://sevilleuptown.com/amenities/), [FAQ](https://sevilleuptown.com/faqs/), [gallery](https://sevilleuptown.com/gallery/), [Walk Score](https://www.walkscore.com/score/imt-seville-uptown-dallas).
+   - Commute: ~14 min est. from 8.2 mi straight-line to Tower 909 (same 1.72 min per straight-line mile ratio). Not a live driving time.
+   - Reason: an officially priced 1,128–1,202 sf 2BR in a covered-garage, pet-friendly Uptown community. It stays under the $2,200 cap with the $50 garage space added, and the finishes match the reference listings. January availability and the Classic finish package need a call.
+
+### Added (gym)
+1. **Recess Fitness Club (Mockingbird)** — 5706 E Mockingbird Ln Suite 310, Dallas 75206. Independent (chain:false), on the "Local walk-in gyms" layer. Not previously mapped or logged.
+   - Official site (recessfitnessclub.com, locations and memberships pages, Dec 16): the Mockingbird club is "open now". Staffed hours are weekdays 5 AM–11 PM and weekends 7 AM–7 PM. Full-time membership is from $119/mo (annual) or $149/mo month-to-month. There is also a daytime plan from $89/mo, a $50 day pass and a $75 week pass.
+   - The site shows a dumbbell run, a machine floor, barbells and plates, unlimited group classes, and recovery amenities (cold plunge, infrared sauna, compression boots). It is a boutique-style club, founded 2020, not a new opening.
+   - Total Nutrition Mockingbird (mapped) is in the same building (Ste 180).
+   - Pin: Esri PointAddress for 5706 E Mockingbird Ln, 32.8361468, -96.7696177 (score 100).
+   - Note: the mapped "24 Hour Fitness" chain pin at the same suite (OSM node/4593898177) is the former tenant, which Yelp marks closed. It was left unchanged because this pass removes nothing.
+   - Reason: an operating independent club with free weights, machines and recovery amenities, verified on its official site and not yet on the map.
+
+### Checked and not added (housing)
+- **610 W 9th St** (Bishop Arts 75208): 2/1 duplex, 1,100 sf, $1,900, off-street parking, no garage stated. Not a fit.
+- **New HAR rows:** 2522 Adam Ln (Lewisville, 3BR townhome, $2,600), 8616 Augustine Rd (Irving, $2,900), 4718 Bryan St #501 ($3,266) and 4818 Manett St #104 ($3,250) (East Dallas townhomes), 413 N Patton Ave (Bishop Arts, 2026 house, $4,500), 431 Exposition Ave (Deep Ellum townhome, $3,000), 6525 Ravendale Ln and 6209/6211 Richmond Ave (Lakewood/White Rock, $3,195–$3,295), 611 Cobblestone Ln (Terraces of Las Colinas, $3,200) and 4211 Rawlins St #642 (3BR, $4,200) are all over the cap or ceiling. 5040 Pershing St and 5307 Morningside Ave are 1BR. 2808 Throckmorton St #209 (2BR, 960 sf, $1,215) is under 1,100 sf. 607 Cobblestone Ln ($2,600) was already logged on Dec 15.
+- **Already mapped or logged:** 4703 Columbia Ave #104 ($2,200) and 9215 Garland Rd #0221 (Reserve at White Rock) are already handled. 1504 Barbara Dr (Lewisville townhome) still has pets unconfirmed as of Dec 15, and nothing today changed that. Every other in-range HAR row was already in an earlier sweep or this log.
+
+### Gyms and supplement stores
+- **Recess Fitness Club Uptown** (3102 Oak Lawn Ave): the official locations page says it is still pre-sale, "expected late February", so it was not added.
+- **Empire Nutrition** (3001 Knox St): the website under that name belongs to a Long Island meal-prep business, so the Dallas store could not be verified. Not added.
+- **4145 Belt Line Rd Ste 214, Addison:** CBD American Shaman, which doesn't count as a supplement store.
+- Crystal Flower Health & Wellness (Grapevine) was already reviewed as an herbal store. Star Pilates, Club Pilates North, My Gym, Body Machine and Crunch Golden Triangle were already reviewed or are studios. West Davis Market is a grocery/café. No new supplement store was added.
+
+### Notes
+- Dedup: Seville Uptown and Recess Fitness Club (Mockingbird) were not on any layer before this pass. The existing entries in L2 and D.gyms are byte-identical to the Dec 15 version; the two new objects were appended.
+- Validation: the 3 inline scripts in index.html and housing-photos.js pass `node --check`; L2 55, gyms 98, supplement stores 63; headless Chrome loads the page with both new entries in the DOM and no script errors.
+- No property, landlord, agent, gym or store contact, applications, tours, memberships or payments from this pass.
+
 ## 2026-12-15 (America/Chicago) — daily update
 
 Daily pass one day after Dec 14. `git pull` showed main at 55ad177 (the Dec 14 update), with no newer commits. Rules unchanged: 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded.

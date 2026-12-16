@@ -766,5 +766,16 @@ window.HOUSING_PHOTOS={
     "checked": "2026-12-11",
     "linkType": "gallery",
     "note": "From the official gallery's 'Your Home' set (captioned 'unit kitchen'). The unit and floor plan are not identified. The gallery also has a B2 kitchen image, but it is a rendering, so it was not used."
+  },
+  "L2|Seville Uptown": {
+    "src": "https://sevilleuptown.com/assets/images/cache/gallery_Kitchen-6208f785f2ed054b37ff28832a0cf868.jpg",
+    "alt": "Seville Uptown apartment kitchen with gray shaker cabinets, white counters, stainless appliances and wood-look floors",
+    "kind": "model",
+    "caption": "Official gallery photo of an apartment kitchen, not unit #0214, #0137 or #0225",
+    "gallery": "https://sevilleuptown.com/gallery/",
+    "credit": "Seville Uptown (official site)",
+    "checked": "2026-12-16",
+    "linkType": "gallery",
+    "note": "From the official gallery's 'Your Apartment' set (alt text 'bright kitchen with high ceilings'). The unit and floor plan are not identified, and it is not stated whether this is a Classic or Renovated finish package."
   }
 };
