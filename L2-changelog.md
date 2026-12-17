@@ -1,5 +1,72 @@
 # L2 listings changelog
 
+## 2026-12-17 (America/Chicago) — daily update
+
+Daily pass one day after Dec 16. `git pull` showed main at c85d115 (the Dec 16 update), with no newer commits. Rules unchanged: January 2027 move, 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline; anything between is flagged), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), actual unit rows instead of "starting at" rents, pets allowed, Plano excluded. Dec 15 standing rule applied: prices only from the property's own website or official availability page (for individually owned townhomes, the listing agent/MLS listing). Aggregators and brightplace were used only to find candidates and read resident-review scores.
+
+Sources: HAR rental results (first page per ZIP, newest first, through the r.jina.ai reader) for 75201, 75202, 75203, 75204, 75206, 75207, 75208, 75214, 75218, 75219, 75226, 75238, 75246, 75001, 75019, 75038, 75039, 75056, 75057, 75063, 75067 and 76051. The priority townhome ZIPs (75208, 75203, 75202, 75214, 75218, 75226) were fetched first. Rows with 2+ beds, at least 1,100 sf and $1,500–$2,450 (170 rows) were diffed against the saved Nov 25–Dec 16 sweeps, index.html and this changelog. Today's pages are saved in `dm-notes/1217/`. Also: the Nov 28 brightplace Dallas list was re-scanned for communities that were named but never reviewed (several were found and checked below), plus web searches for new lease-ups, priority-area townhomes, new gyms and new supplement stores.
+
+**Added: 0 housing, 3 gyms (PARADIGM Gym Lakewood, PARADIGM Gym Highland Park/Lemmon Ave, MVEMENT), 0 supplement stores.** Nothing removed or changed. L2 stays **55**. Gyms go from 98 to **101** (64 chain, 37 independent). Supplement stores stay **63**. housing-photos.js unchanged.
+
+### Added (gyms, "Local walk-in gyms" layer, chain:false)
+1. **PARADIGM Gym (Lakewood)**: 5815 Live Oak St Unit 104, Dallas 75214 (Old East Dallas/Lakewood, near Live Oak and Skillman).
+   - Official site (paradigmgyms.com memberships, day-pass, amenities and gallery pages, Dec 17): 24-hour member access through the app. Staffed hours are Mon–Fri 6 AM–8 PM and Sat–Sun 9 AM–5 PM. Platinum Pro is $169/mo month-to-month with no enrollment fee. Platinum Elite is $899 down plus $99/mo. Diamond Executive is $1,899/yr. A 1-day pass is $30, but it covers staffed hours only (no 24-hour access, scans or classes).
+   - Equipment: official gallery photos show a full dumbbell rack, adjustable benches, power racks with barbells and plates, and plate-loaded machines. The gallery doesn't say which location each photo is from.
+   - Recovery: infrared sauna, Normatec, Styku 3D scanner, SECA body-composition analyzer, towel service and private showers.
+   - Pin: Esri PointAddress for 5815 Live Oak St, 32.812349, -96.7613741 (score 100). No mapped gym within 300 m.
+   - Reason: an independent 24/7 gym with real free weights and racks, verified on its official site and not on any layer or in this log. The Dec 4, 2026 Perspire "Best Gyms in Dallas" guide, which surfaced it, was used only to find it.
+2. **PARADIGM Gym (Highland Park / Lemmon Ave)**: 4140 Lemmon Ave Ste 250 & 275, Dallas 75219 (Oak Lawn).
+   - The official memberships page says "NOW OPEN" for this address. Yelp also lists Paradigm at 4140 Lemmon Ave as a gym.
+   - The membership join links on the page are for Lakewood, so Highland Park pricing and 24-hour access need confirming. The gallery doesn't label photos by location, so no club-specific equipment is claimed.
+   - Pin: Esri PointAddress 32.8154806, -96.8094811 (score 100). Gloria's, a mapped restaurant, shares the street address.
+   - Reason: a second operating location of the same verified independent gym, in an original map area. No opening date is claimed.
+3. **MVEMENT (House of Health)**: 7560 Greenville Ave, Dallas 75231 (Greenville Ave between Ross and I-635). The address comes from the official site footer.
+   - Official site (home, about, classes and membership pages, Dec 17): a 16,000 sq ft independent "social health club". Open gym has "top-of-the-line machines, free weights, and spacious workout areas".
+   - Classes: LIFT Circuit (Strength and Sculpt), functional/HIIT, metcon with TRX and kettlebells, boxing, kickboxing and yoga.
+   - Recovery and services: cold plunges, infrared saunas, Normatec, DEXA and 3D scans, childcare and a medical clinic.
+   - It sells its own supplements in-house (whey, recovery and pre-workout), so it is mapped as a gym, not a supplement store. Membership prices appear only in images and Mindbody, so none are listed. Hours aren't on the fetched official pages, so none are listed.
+   - Pin: Esri PointAddress 32.8850249, -96.7580385 (score 100).
+   - Reason: an operating independent full gym with free weights and recovery, verified officially and not yet mapped or logged.
+
+### Checked and not added (housing)
+- **Trend Design District** (1531 Inspiration Dr, 75207; RPM Living; new to this log). This was the closest miss.
+  - Official floor-plan and unit pages (trenddesigndistrict.com, Dec 17; totals include all mandatory fees): B2 2/2, 1,128 sf, **#2028 $1,944** (base $1,875) and **#4080 $1,969**, both available now. B6 1,327 sf: #3065 $2,054 (Feb 1) and #2064 $2,109 (Dec 23).
+  - Those prices are only for **16–18-month leases**. The property's official cost-calculator data (RentCafe, linked from the site) prices #2028 at **$2,973 base / $3,042 total on a 12-month lease**.
+  - For a January start, the same data shows #2028 at $1,946 base on a 16-month lease starting Jan 4 (about $2,015 total) and $1,990 base on an 18-month lease starting Jan 15. A 12-month lease is $3,068–$3,199 base.
+  - Fees: mandatory $69/mo (amenity $30, doorstep trash $30, pest $6, trash admin $3). Reserved parking is $50/mo (optional).
+  - Parking type: community parking garage. OSM way 674132481 (parking=multi-storey, private) sits on the parcel, and the Esri aerial shows a wrapped deck.
+  - Pets: the official pet policy says all dog breeds and sizes are welcome ($400 fee, $25/mo, pet interview). Special: "4 weeks free" holiday banner.
+  - Reviews: brightplace 4.2 overall, building quality 4.7.
+  - **Not added:** the in-budget units (#2028, #4080, #3065, #2064) are not tagged "Upgraded". The official gallery shows two finish packages: an upgraded white package (in line with the reference listings) and a classic package with brown cabinets and granite (the same standard that kept Eleven10 and Arrive West End off). The "Upgraded" B6 units (#1014, #1016, #3021, #3067) are $2,276–$2,334 total, over the cap. The budget price also needs a 16–18-month lease (12-month is about $3,000+).
+  - Worth re-checking if an Upgraded 2BR drops under $2,200 or the 12-month price falls.
+- **AVANT on Market Center** (1955 Market Center Blvd, 75207; Sentinel; new to this log).
+  - Official unit rows (avantmarketcenter.com, Dec 17): B2 1,171 sf #2129 at $1,891–$2,022, available **Jan 24, 2027**. B3 1,207 sf #2327 at $1,750–$1,911, available now. B7 1,306 sf #2400 at $2,042–$2,161, available Jan 8.
+  - Official fees: pest control $3, usage-based water/sewer/trash plus 8%, and a $50/mo parking permit. Remote-access multi-level parking garage (official).
+  - Pets: max 2, **35-lb limit** and breed restrictions.
+  - **Not added on quality:** brightplace overall 2.5, building quality 2.8, management 2.8 (resident reviews cite frequent elevator and garage-door breakdowns, noise and mold), below the 3.4 overall that kept Alesio off. Walkability is graded F.
+- **Not added on building quality:** Banyan Flats (building quality 1.7) and Maddox (building quality 2.5; B1 1,189 sf from $2,045).
+- **Over the cap on official pages:**
+  - Cortland Farmers Market: Pomegranate 1,115 sf from $2,227 including fees; Passionfruit is 1,058 sf.
+  - Gables Villa Rosa: 2BR total from $2,823.
+  - Glass House by Windsor: 2BR $3,093+.
+  - The Monterey by Windsor: 2BR from $2,400.
+  - Windsor Fitzhugh: 2BR from $2,667.
+- **Over the cap per brightplace (official pages not needed):** Residences at the Grove (2BR $3,276+), One Dallas Center (2BR $2,826), Eastbridge (top of range $2,987; 2BR not under the cap) and Lofts at Mockingbird Station (1BR from $2,082). The Marquis of State Thomas's 2BR plan shows "contact for pricing" with no official price, so it wasn't added.
+- **New HAR rows (3):**
+  - **217 Lake Park Rd** (Lewisville 75057; MLS 21456163): a 1989 duplex townhome, 2/2.5, 1,588 sf, $1,800, attached 1-car garage, pets "Yes", $180 deposit.
+  - Not added for now: it is a far-suburb, low-priority resale, and the HAR page loaded no listing photos, so finishes and condition can't be checked. Its twin, 215 Lake Park Rd, was listed in March at $2,100, but that is a different unit.
+  - 11422 Lippitt Ave (75218; 1951 single-family, 3BR, 1,117 sf, $2,050, detached rear garage, pets case-by-case) is older house stock, not a townhome. 2200 N Mill St (Lewisville; 1970 4BR house, $2,400) was also passed over. Every other in-range row was already in an earlier sweep or this log.
+
+### Gyms and supplement stores
+- Gold's Gym North is already mapped. The Crunch Lewisville filings (Vista Ridge Plaza and 420 E Round Grove Rd) say construction runs Jan–Dec 2027, so they are not open. EōS Garland is out of area and only a filing.
+- From the Perspire list: D-Town CrossFit, MADabolic and GRIT are class studios, and The Movement Standard is a mobility studio, so none was added. Trophy, Summit, Colaw and Hunger in the Wild are already mapped.
+- Supplement searches returned stores already mapped or already reviewed (Alpha Fuel, Total Nutrition, Vitamin Shoppe, JSN). **Lean Kitchen** (Colleyville) is a meal-prep shop that also sells some supplements, not a supplement store. No new independent store was added.
+
+### Notes
+- Dedup: none of the three new gyms was on any layer or in this log, and no mapped gym is within 300 m of any of the three pins. The first 98 D.gyms objects and the rest of index.html are byte-identical to the Dec 16 version; the three objects were appended.
+- Validation: the 3 inline scripts in index.html and housing-photos.js pass `node --check`. L2 55, gyms 101, supplement stores 63. Headless Chrome loads the page with D.gyms = 101 and no script errors.
+- No property, landlord, agent, gym or store contact, applications, tours, memberships or payments from this pass.
+
 ## 2026-12-16 (America/Chicago) — daily update
 
 Daily pass one day after Dec 15. `git pull` showed main at d6de6da (the Dec 15 update), with no newer commits. Rules unchanged: January 2027 move, 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), face rent on actual unit rows, pets allowed, Plano excluded. New standing rule from Dec 15 applied: prices only from the property's own website or official availability page, or for individually owned townhomes the listing agent/MLS listing itself. Aggregators were used only to discover candidates.
