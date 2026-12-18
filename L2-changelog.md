@@ -1,5 +1,50 @@
 # L2 listings changelog
 
+## 2026-12-18 (America/Chicago) — daily update
+
+Daily pass one day after Dec 17. `git pull --ff-only` showed main at 2768dd7 (the Dec 17 update), with no newer commits. Rules unchanged: January 2027 move, 2+ BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory monthly fees and garage charges ($2,100 baseline; anything between is flagged), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged; Downtown Dallas, Bishop Arts, and White Rock Lake prioritized first), actual unit rows instead of "starting at" rents, pets allowed, Plano excluded. Dec 15 standing rule applied: prices only from the property's own website or official availability page (for individually owned townhomes, the listing agent/MLS listing).
+
+Sources: HAR rental results (first page per ZIP, newest first, through r.jina.ai) for all 22 ZIPs — priority townhome ZIPs first (75208, 75203, 75202, 75214, 75218, 75226), then 75201, 75204, 75206, 75207, 75219, 75238, 75246, 75001, 75019, 75038, 75039, 75056, 75057, 75063, 75067 and 76051. 1,109 total rows parsed (173 in-range: 2+ BR, >=1,100 sf, $1,500–$2,450), diffed against Dec 17 and prior sweeps, index.html, and this changelog; saved in `dm-notes/1218/`. Also re-scanned unreviewed communities from `dm-notes/1128/bp_dallas.txt` in target Dallas ZIPs, plus targeted web searches for new lease-ups, priority-area townhomes, unmapped gyms, and unmapped independent supplement stores.
+
+**Added: 1 housing (Parc at White Rock, L2), 4 gyms (Diesel Fitness, Club Studio Coppell, Club Studio Dallas — Lake Highlands, Club Studio Dallas — Arapaho Rd), 0 supplement stores.** Nothing removed or changed. L2 goes from 55 to **56**. Gyms go from 101 to **105** (67 chain, 38 independent). Supplement stores stay **63**. `housing-photos.js` updated with `L2|Parc at White Rock`.
+
+### Added (housing, L2 orange layer)
+1. **Parc at White Rock** (`7545 E Northwest Hwy, Dallas 75238`, White Rock Lake / Lake Highlands edge, adjacent to White Rock DART Station):
+   - Official site (`parcwhiterock.com/floorplans/winecup-iii` and SecureCafe RentalOptions calculator, Dec 18, 2026): **Winecup III** 2/2, **1,237 sf**, **Apt #303** (3rd floor, available now).
+   - Pricing: **$2,123/mo base** on a 12-month lease starting **Jan 4, 2027**, plus **$43/mo** required monthly fees from the official Fee Guide ($35 Valet Trash + $3 ConService Pest Control + $5 ConService Resident Billing Fee) = **$2,166/mo total** (**flagged**: between $2,100 baseline and $2,200 hard cap). On a **15-month lease**, #303 is **$2,031/mo base / $2,074/mo total**. Caveat noted transparently: 12-month base varies by move-in date ($2,220 / $2,263 total for Dec 18; $2,162 / $2,205 total for Jan 15), so a Jan 4 start or 15-month term is needed to stay at/under $2,200.
+   - Parking: multi-story wrapped community parking garage verified on Esri World Imagery aerial and official Fee Guide (`$75 Per Garage Remote`; optional Reserved Parking Spot $100/mo — confirm unreserved garage parking is $0).
+   - Quality & reviews: official gallery photos inspected (`parc_kitchen.jpg`, `parc_living.jpg`) — modern flat-panel wood-grain cabinetry, dark subway tile backsplash, light quartz-look counters, stainless appliances, wood-plank floors. Reviews: ApartmentRatings 4.2/5 (311 reviews), RentCafe 4.0, Chamber 3.3 (133 reviews), Yelp 2.7 (32 reviews); noted a 3-month-old HAR roach report so Trentin can ask on tour.
+   - Pin: Esri PointAddress `32.8557563, -96.7322070` (score 100). Walk Score 47 (Car-Dependent), 1-min walk to White Rock DART Station (Blue Line) and White Rock Lake Park/trail.
+
+### Added (gyms)
+1. **Diesel Fitness** (`2901 Cityplace W Blvd #100, Dallas 75204`, `chain: false`, Local walk-in gyms):
+   - Official site (`dieselfitness214.com`, © 2026): independent owner-operated gym in Uptown/Cityplace. Hours Mon–Fri 5:00 AM–10:00 PM, Sat–Sun 8:00 AM–6:00 PM. Out-of-town guest pass $40; monthly rates not posted. Multiple squat racks, 3 dumbbell racks, isolation machines, indoor turf, functional training area, boxing space, group classes, personal training, showers.
+   - Pin: Esri PointAddress `32.8063272, -96.7959998` (score 100). Nearest mapped gym ~510 m away (LA Fitness).
+2. **Club Studio (Coppell — Denton Tap Rd)** (`250 W State Highway 121, Coppell 75019`, `chain: true`):
+   - Official site (`clubstudiofitness.com` clubid=1504, Fitness International LLC): open; Mon–Thu 5 AM–10 PM, Fri 5 AM–9 PM, Sat–Sun 7 AM–6 PM; $139/mo online single-member rate. Free weights, cardio strength floor, indoor pool, sauna, cryotherapy, red light therapy, recovery room, towels, personal training, boutique studios.
+   - Pin: Esri PointAddress `32.9897000, -96.9997000` (score 100). No mapped gym within 500 m.
+3. **Club Studio (Dallas — Lake Highlands)** (`7211 Skillman St, Dallas 75231`, `chain: true`):
+   - Official site (`clubstudiofitness.com` clubid=1522): open; Mon–Thu 5 AM–10 PM, Fri 5 AM–9 PM, Sat–Sun 7 AM–6 PM. Free weights, cardio strength floor, functional training, indoor pool, sauna, cryotherapy, red light therapy, recovery room, towels, personal training, boutique studios. Shares address with older mapped LA Fitness pin (left untouched).
+   - Pin: Esri PointAddress `32.8795599, -96.7362100` (score 100).
+4. **Club Studio (Dallas — Arapaho Rd)** (`7007 Arapaho Rd, Dallas 75248`, `chain: true`):
+   - Official site (`clubstudiofitness.com` clubid=1324): open; Mon–Thu 5 AM–10 PM, Fri 5 AM–9 PM, Sat–Sun 7 AM–6 PM; $169/mo online single-member rate. Free weights, cardio strength floor, functional training, sauna, cryotherapy, red light therapy, recovery room, pickleball, Beaming Cafe juice bar, towels, personal training, boutique studios.
+   - Pin: Esri PointAddress `32.9632815, -96.7877891` (score 100). No mapped gym within 500 m.
+
+### Checked and not added (housing)
+- **HAR new/price-changed rows (6 vs Dec 17):**
+  - `2719 Stonehaven Ct` (Irving 75038, $1,850, 3BR 1,150 sf, 1973 condo): **0 garages / 1 carport** — no private/attached garage.
+  - `1249 W Hudgins St` (Grapevine 76051, $2,100, 3BR 1,482 sf, 1985 duplex): **Available February 15, 2027** — misses January 2027 move window.
+  - `217 Cimarron Trl #5` (Irving 75063, $2,399 base, 3BR 1,437 sf, 1992 Valley Ranch condo): mandatory $245/mo amenities fee brings total to **$2,644/mo** (over cap), plus **no cats allowed**.
+  - `4518 W Lake Highlands Dr` (The Colony 75056, $2,195 SFH), `619 Ava Trl` (Lewisville 75057, $2,400 SFH), `8945 Flicker Ln` (Dallas 75238, $2,299 1969 SFH): previously seen single-family houses, not qualifying apartments/priority townhomes.
+- **Unreviewed apartments checked:**
+  - **Tenison at White Rock** (7440 La Vista Dr, 75214): 2BRs max out at 1,026–1,046 sf (under 1,100 sf).
+  - **5 Mockingbird** (5555 E Mockingbird Ln, 75206): B2 (#3216, 1,152 sf) starts at $2,108 base and B3 (1,171–1,176 sf) at $2,133 base; no itemized Fee Guide on floorplans page and online leasing pricing did not load, so total with mandatory fees could not be verified under $2,200.
+  - **Priority townhome web checks:** 629 N Tyler St #108 (Bishop Arts, $2,750), 805 Melba St #B ($2,800), 427 W 10th St #101 ($2,500), 4315 Scurry St #203 ($3,400) all over townhome cap; 14400 Montfort Dr ($1,749, 1,083 sf) under 1,100 sf; 7546/7436 Brentcove Cir (75214, $2,195) have shared detached garage, not private/attached; 9215 Garland Rd #0221 (Reserve at White Rock) already handled.
+
+### Checked and not added (gyms & supplement stores)
+- **Gyms:** Power Play Fitness (17330 Preston Rd #120b, 75252 — semi-private personal training facility, no open-gym membership rates/terms verified); Progressive Overload Dallas (521 W Campbell Rd Ste 300, Richardson 75080 — outside target Dallas/suburb list); Silverback Fitt Gym (Kennedale — outside target areas); Crunch Fitness Lewisville (public filings / planned, not yet open); Oak Cliff guide (Planet Fitness 12th, Anytime Fitness Bishop Arts, Colaw Fitness, Fitness Connection Oak Cliff already mapped/checked; Oak Cliff Pilates, Jungle Studio, Darkside Muay Thai are class/fight studios; Inspire Fitness lacks verified open-gym details).
+- **Supplement stores:** Alpha Fuel Nutrition (Lewisville), Fit Core Supplements (The Colony), and HercSupps (Plano/Richardson) already mapped; Ultimate Sport Nutrition, Nutrition Nation, and Nutritec already logged. BUFF Supplements (13727 Noel Rd, 75240) and VIP Supplement Warehouse (17390 Preston Rd Ste 360, 75252) lack official websites/verified OTC pre-workout inventory; One Stop Nutrition Highland Village (3196 Justin Rd #203, 75077) is a smoothie/juice bar without verified OTC pre-workout stock; Herbmart (6464 E Northwest Hwy) is an herbal/vitamin shop without verified pre-workout stock; M1 LABS is in Frisco (outside target areas).
+
 ## 2026-12-17 (America/Chicago) — daily update
 
 Daily pass one day after Dec 16. `git pull` showed main at c85d115 (the Dec 16 update), with no newer commits. Rules unchanged: January 2027 move, 2BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory fees and garage charges ($2,100 baseline; anything between is flagged), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged), actual unit rows instead of "starting at" rents, pets allowed, Plano excluded. Dec 15 standing rule applied: prices only from the property's own website or official availability page (for individually owned townhomes, the listing agent/MLS listing). Aggregators and brightplace were used only to find candidates and read resident-review scores.

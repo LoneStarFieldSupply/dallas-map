@@ -777,5 +777,16 @@ window.HOUSING_PHOTOS={
     "checked": "2026-12-16",
     "linkType": "gallery",
     "note": "From the official gallery's 'Your Apartment' set (alt text 'bright kitchen with high ceilings'). The unit and floor plan are not identified, and it is not stated whether this is a Classic or Renovated finish package."
+  },
+  "L2|Parc at White Rock": {
+    "src": "https://resource.rentcafe.com/image/upload/q_auto,f_auto,c_limit,w_1200/s3/2/143212/tx_dallas_parcatwhiterock_p1328975_10_5154_1_photogallery.jpg",
+    "alt": "Parc at White Rock apartment kitchen with flat-panel wood-grain cabinets, dark subway tile backsplash, light quartz-look counters and stainless appliances",
+    "kind": "model",
+    "caption": "Official gallery photo of an apartment kitchen, not unit #303",
+    "gallery": "https://www.parcwhiterock.com/photogallery",
+    "credit": "Parc at White Rock (official site)",
+    "checked": "2026-12-18",
+    "linkType": "gallery",
+    "note": "From the official photo gallery (captioned 'Modern Kitchen at Parc at White Rock'). The unit and floor plan are not identified."
   }
 };
