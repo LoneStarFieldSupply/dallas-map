@@ -1,5 +1,25 @@
 # L2 listings changelog
 
+## 2026-12-19 (America/Chicago) — daily update
+
+Daily pass one day after Dec 18 (main at 1a05f28). Rules unchanged: January 2027 move, 2+ BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory monthly fees and garage charges ($2,100 baseline; anything between is flagged), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged; Downtown Dallas, Bishop Arts, and White Rock Lake prioritized first), actual unit rows instead of "starting at" rents, pets allowed, Plano excluded. Dec 15 standing rule applied: apartment prices taken only from the property's own website or official availability page (never aggregators).
+
+**Added: 0 housing, 1 gym (CLUB4 Fitness Coppell), 0 supplement stores.** Nothing removed or changed. L2 stays **56**. Gyms go from 105 to **106** (68 chain, 38 independent). Supplement stores stay **63**. `housing-photos.js` unchanged.
+
+### Added (gyms)
+1. **CLUB4 Fitness (Coppell)** (`820 S MacArthur Blvd Ste 130, Coppell 75019`, `chain: true`):
+   - Official site (`club4fitness.com/locations/coppell/` and `/memberships/`, checked Dec 19, 2026): open; 24/7 access for Premium and Premium Plus members, with staffed/standard hours Mon–Thu 5:00 AM–11:00 PM, Fri 5:00 AM–9:00 PM, Sat 7:00 AM–8:00 PM, Sun 8:00 AM–8:00 PM.
+   - Official 12-month ACH pricing: Basic $10/mo (staffed hours, fitness floor & cardio), Premium $25.99/mo (24/7 access, all clubs, studio/Les Mills/cycling classes, tanning/red light therapy, hydromassage), Premium Plus $35.99/mo (adds CLUB360 and Kids' Club).
+   - Official amenities: spacious gym floor with fitness machines, CARDIO², functional turf area, saunas, red light therapy, locker rooms with showers, indoor cycling and specialty studios, Recover & Re-Caffeinate lounge.
+   - Pin: Esri World Geocoder Subaddress `32.9513891, -96.9557549` (score 100). Not a new opening claim.
+
+### Reviewed and not added
+- **Housing (priority townhomes & apartments)**:
+  - Priority townhomes checked (Bishop Arts / Oak Cliff, White Rock / Lakewood, Downtown / East Dallas): 629 N Tyler St ($2,750), 805 Melba St #B ($2,800), 422 W 9th St #103 ($3,800), 427 W 10th St #101 ($2,500), 727 W 10th St #108 ($3,150), 10023 Olmos Dr ($2,600), 4427 Viburnum ($3,200), 1504 Burlew St #101 ($3,700) — all over budget; 5088 Matilda St (1,038 sf, under 1,100 sf); 610 W 9th St (1920s-era duplex, 1 bath, no verified private garage).
+  - Unmapped apartments checked directly on official sites: **The Drake White Rock** (7450 Coronado Ave — 0 units currently available on official floorplans), **The Armstrong at Knox** (4525 Cole Ave — 2BR B11 $4,638/mo), **Vidorra Knox District** (4700 McKinney Ave — studios start at $2,057/mo), **White Rock Views** (12-unit boutique 2BR/1BA community without a community parking garage).
+- **Gyms & supplement stores**:
+  - Previously reviewed/mapped gyms and stores deduplicated (Pinnacle Strength Grand Prairie, Progressive Overload Dallas Richardson, Bishop Arts Fitness, Cowboys Fit Downtown, Trophy Fitness Uptown, Alpha Fuel Nutrition, HercSupps, Fit Core Supplements, Ultimate Sports Nutrition, One Stop Nutrition Highland Village). M1 Labs is online-only; JSN Sports Nutrition promotes SARMs rather than verified legal OTC pre-workout focus. No new independent supplement store qualified.
+
 ## 2026-12-18 (America/Chicago) — daily update
 
 Daily pass one day after Dec 17. `git pull --ff-only` showed main at 2768dd7 (the Dec 17 update), with no newer commits. Rules unchanged: January 2027 move, 2+ BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory monthly fees and garage charges ($2,100 baseline; anything between is flagged), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged; Downtown Dallas, Bishop Arts, and White Rock Lake prioritized first), actual unit rows instead of "starting at" rents, pets allowed, Plano excluded. Dec 15 standing rule applied: prices only from the property's own website or official availability page (for individually owned townhomes, the listing agent/MLS listing).
