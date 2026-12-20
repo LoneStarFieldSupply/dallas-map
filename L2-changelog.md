@@ -1,5 +1,41 @@
 # L2 listings changelog
 
+## 2026-12-20 (America/Chicago) — daily update
+
+Daily pass one day after Dec 19. Rules unchanged: January 2027 move, 2+ BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory monthly fees and garage charges ($2,100 baseline; anything between is flagged), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged; Downtown Dallas, Bishop Arts, and White Rock Lake prioritized first), actual unit rows instead of "starting at" rents, pets allowed, Plano excluded. Dec 15 standing rule applied: apartment prices taken only from the property's own website or official availability page (never aggregators).
+
+Sources: HAR rental results (first page per ZIP, newest first) for all 22 ZIPs. 1,100 total rows parsed (185 in-range: 2+ BR, >=1,100 sf, $1,500–$2,450), diffed against prior sweeps, index.html, and this changelog. Only 2 rows were new vs prior sweeps, both single-family houses. Also checked Fort Worth communities (Near Southside and West 7th) on their official sites, plus unmapped Fort Worth gyms and supplement stores.
+
+**Added: 1 housing (Montage Southside, L2), 2 gyms (The Castle MetroFlex Gym Fort Worth, Absolute Recomp Fort Worth), 0 supplement stores.** Nothing removed or changed. L2 goes from 56 to **57**. Gyms go from 106 to **108** (68 chain, 40 independent). Supplement stores stay **63**. `housing-photos.js` updated with `L2|Montage Southside`.
+
+### Added (housing, L2 orange layer)
+1. **Montage Southside** (`200 W Daggett Ave, Fort Worth 76104`, Near Southside, Fort Worth, near T&P Station and Magnolia Ave):
+   - Official site (`montagesouthside.com/floorplans/b1` and SecureCafe RentalOptions calculator, Dec 20, 2026): **B1** 2/2, **1,115 sf**. **#248** (available now) **$2,045/mo base**, **#156** (available now) **$2,060/mo base**, **#348** (available Dec 26, 2026) **$2,120/mo base**, all on a 12-month lease starting **Jan 4, 2027**.
+   - Required monthly fees in the official calculator total **$53/mo** ($35 Valet Trash + $10 Package Locker + $5 Pest Control + $3 Trash Admin Fee). Totals: **#248 $2,098/mo**, **#156 $2,113/mo** and **#348 $2,173/mo** (the last two **flagged**: between $2,100 baseline and $2,200 hard cap).
+   - Parking: community parking garage (official amenities: "Parking garage w/ optional reserved parking spaces available"; EV stations in the garage). **The garage fee is unstated, not confirmed free**: no parking price is on the official amenities or FAQ pages, no parking line appears in the calculator, and the calculator warns that additional non-optional fees may not be included. Ask the leasing office before applying.
+   - Special: official site advertises up to 6 weeks free on select apartment homes. Face rents used, not net-effective.
+   - Not used: B2 1,124 sf from $2,261 and B3 1,156 sf from $2,237 (over the cap before fees); B4 and B5 "Call for details".
+   - Quality & reviews: official gallery photos inspected (`mont_k1.jpg`) show light wood shaker cabinets, speckled granite counters, white herringbone tile backsplash, stainless appliances and wood-look plank floors. Washer/dryer included. Reviews: VeryApt 8.5/10 (14 reviews); complaints about thin walls/noise, and a Feb 2025 report of garage car thefts with no cameras added.
+   - Pets: official policy max 2, $400 fee and $25/mo per pet, breed restrictions.
+   - Pin: Esri PointAddress `32.7424638, -97.3266743` (score 100). Walk Score 81 (Very Walkable), five-minute walk to the TRE at T&P Station. About 24.4 mi straight-line from the map's drive-estimate origin (~41 min est.).
+
+### Added (gyms, "Local walk-in gyms" layer, chain:false)
+1. **The Castle MetroFlex Gym (Fort Worth)** (`5501 Thelin St #125, Fort Worth 76115`):
+   - Official site (`thecastlemetroflex.com` home, about and membership plans pages, Dec 20): family-owned hardcore gym, described as a 50,000 sq ft facility. Hours Mon–Fri 6 AM–10 PM, Sat 10 AM–6 PM, Sun 10 AM–4 PM.
+   - Official prices (tax included): auto draft single $32.48, joint $48.71; paid in full 1 year $310/person; day pass $15, week pass $25. No sign-up fee or binding contract per the site.
+   - Equipment: 11 power cages, 29 platforms, competition racks, monolift, kilo plates, dumbbells to 160 lb, strongman implements, sled run, boxing ring and MMA cage.
+   - Pin: Esri PointAddress `32.6677555, -97.3290874` (score 100); OSM `way/498364604` is about 150 m away. About 5.2 mi from Montage Southside. Metroflex Gym Plano (already mapped) is a separate gym.
+2. **Absolute Recomp Fort Worth** (`4931 Overton Ridge Blvd, Fort Worth 76132`):
+   - Official site (`absoluterecompgyms.com/fort-worth-tx/`, Dec 20): open and staffed 24/7/365. Competition-grade racks, calibrated plates, exclusive machines, turf, cardio, posing room, locker rooms with private showers, men's and women's saunas.
+   - Official join page: Single Club $65/mo, Multi-Club $70/mo, Pro Card $80/mo web rates before tax ($70.36 / $75.77 / $86.60 monthly with tax).
+   - Pin: official page structured-data point `32.6751137, -97.40221`; Esri PointAddress about 5 m away. About 6.4 mi from Montage Southside. Other Absolute Recomp clubs already mapped.
+
+### Reviewed and not added
+- **HAR new rows (2 vs prior sweeps):** `17018 Planters Row` (Addison 75001, $2,450, 2BR 1,402 sf, Single Family) and `553 Valley View Dr` (Lewisville 75067, $2,450, 3BR 1,470 sf, Single Family) are single-family houses, not qualifying apartments or priority townhomes. The other 183 in-range rows had been seen in earlier sweeps.
+- **Fort Worth apartments checked on official sites:** **Aviator West 7th** B2 (up to 1,129 sf) shows its one available unit on Feb 12, 2027, which misses the January 2027 move window. **The Bowery at Southside** (220 E Broadway Ave, 76104) qualifying 2BR units are not available until February 2027 (missing the January 2027 move window); **Firestone at West 7th** (1001 W 7th St, 76102) has attached garages and carports rather than a community parking garage. Neither was added.
+- **Gyms:** **Panther City Strength** (6550 Camp Bowie Blvd Ste 121, Fort Worth) says on its official site that it is closed effective 12/21/26. Not added.
+- **Supplement stores:** none added. **Nutrishop Fort Worth / Alliance** (3529 Heritage Trace Pkwy, Fort Worth) is a franchise chain with no store-level evidence of a strong OTC pre-workout selection; not added.
+
 ## 2026-12-19 (America/Chicago) — daily update
 
 Daily pass one day after Dec 18 (main at 1a05f28). Rules unchanged: January 2027 move, 2+ BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory monthly fees and garage charges ($2,100 baseline; anything between is flagged), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged; Downtown Dallas, Bishop Arts, and White Rock Lake prioritized first), actual unit rows instead of "starting at" rents, pets allowed, Plano excluded. Dec 15 standing rule applied: apartment prices taken only from the property's own website or official availability page (never aggregators).

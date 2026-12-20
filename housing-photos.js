@@ -559,17 +559,17 @@ window.HOUSING_PHOTOS={
     "linkType": "website"
   },
   "L2|The Sevens": {
-      "gallery": "https://www.sevensapts.com/tx/dallas/photogallery",
-      "note": "No safely reusable official photo URL was verified this pass. The mapped source is the official photo gallery.",
-      "checked": "2026-11-13",
-      "linkType": "gallery"
-    },
+    "gallery": "https://www.sevensapts.com/tx/dallas/photogallery",
+    "note": "No safely reusable official photo URL was verified this pass. The mapped source is the official photo gallery.",
+    "checked": "2026-11-13",
+    "linkType": "gallery"
+  },
   "L2|The Mark at Midtown": {
-      "gallery": "https://www.themarkdallas.com/photogallery",
-      "note": "No safely reusable official photo URL was verified this pass. The mapped source is the official photo gallery.",
-      "checked": "2026-11-13",
-      "linkType": "gallery"
-    },
+    "gallery": "https://www.themarkdallas.com/photogallery",
+    "note": "No safely reusable official photo URL was verified this pass. The mapped source is the official photo gallery.",
+    "checked": "2026-11-13",
+    "linkType": "gallery"
+  },
   "L2|The Nash": {
     "gallery": "https://www.thenashapt.com/",
     "note": "No safely reusable official photo URL was verified this pass. The mapped source is the official community website.",
@@ -788,5 +788,16 @@ window.HOUSING_PHOTOS={
     "checked": "2026-12-18",
     "linkType": "gallery",
     "note": "From the official photo gallery (captioned 'Modern Kitchen at Parc at White Rock'). The unit and floor plan are not identified."
+  },
+  "L2|Montage Southside": {
+    "src": "https://resource.rentcafe.com/image/upload/q_auto,f_auto,c_limit,w_1200/s3/2/11269/29-print-200%20w%20daggett%20ave%20unit%20124-s1112-008.jpg",
+    "alt": "Montage Southside apartment kitchen with light wood shaker cabinets, speckled granite counters, white herringbone tile backsplash, stainless appliances and a granite-topped island",
+    "kind": "model",
+    "caption": "Official gallery photo of an apartment kitchen (file named for unit 124), not units #248, #156 or #348",
+    "gallery": "https://www.montagesouthside.com/photogallery",
+    "credit": "Montage Southside (official site)",
+    "checked": "2026-12-20",
+    "linkType": "gallery",
+    "note": "From the official photo gallery (alt text 'A kitchen with a granite countertop and stainless steel appliances.'). The floor plan is not identified."
   }
 };
