@@ -799,5 +799,16 @@ window.HOUSING_PHOTOS={
     "checked": "2026-12-20",
     "linkType": "gallery",
     "note": "From the official photo gallery (alt text 'A kitchen with a granite countertop and stainless steel appliances.'). The floor plan is not identified."
+  },
+  "L2|Broadstone on Trinity": {
+    "src": "https://broadstoneontrinity.com/assets/images/cache/7_img_0021-cc23cec60f87a437faabcf924b45a613.jpg",
+    "alt": "Broadstone on Trinity model apartment kitchen with two-tone white and black cabinets, white quartz countertops, stainless steel appliances, wood-look plank floors, and balcony door",
+    "kind": "model",
+    "caption": "Official gallery photo of a model apartment kitchen and living area, not units #1-333, #1-338 or #2-409",
+    "gallery": "https://broadstoneontrinity.com/gallery/",
+    "linkType": "gallery",
+    "credit": "Broadstone on Trinity (official site)",
+    "note": "Official property gallery photo inspected Dec 21, 2026.",
+    "checked": "2026-12-21"
   }
 };

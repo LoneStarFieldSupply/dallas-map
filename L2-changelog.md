@@ -1,5 +1,40 @@
 # L2 listings changelog
 
+## 2026-12-21 (America/Chicago) — daily update
+
+Daily pass one day after Dec 20. Rules unchanged: January 2027 move, 2+ BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory monthly fees and garage charges ($2,100 baseline; anything between is flagged), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged; Downtown Dallas, Bishop Arts, and White Rock Lake prioritized first), actual unit rows instead of "starting at" rents, pets allowed, Plano excluded. Dec 15 standing rule applied: apartment prices taken only from the property's own website or official availability page (never aggregators).
+
+Sources: HAR rental results (first page per ZIP, newest first) for all 22 ZIPs (priority townhome ZIPs 75208, 75203, 75202, 75214, 75218, 75226 first, then 75201, 75204, 75206, 75207, 75219, 75238, 75246, 75001, 75019, 75038, 75039, 75056, 75057, 75063, 75067, 76051). 1,103 total rows parsed (175 in-range: 2+ BR, >=1,100 sf, $1,400–$2,450; 97 non-Single-Family; 45 unseen vs existing map layers and changelog). Also checked 8 Fort Worth communities on their official websites (Broadstone on Trinity, The Kelley at Samuels Ave, Bexley Clearfork, The George at Clearfork, Mag & May, Burnett Lofts, The Lofts at West 7th, Cityscape Arts), plus unmapped Fort Worth & suburb independent gyms and supplement stores.
+
+**Added: 1 housing (Broadstone on Trinity, L2), 3 gyms (Gym Evolution, Fort Worth Barbell, Westfork Fitness), 1 supplement store (Nutrition Nation — Westworth Village / Fort Worth).** Nothing removed or changed. L2 goes from 57 to **58**. Gyms go from 108 to **111** (68 chain, 43 independent). Supplement stores go from 63 to **64**. `housing-photos.js` updated with `L2|Broadstone on Trinity`.
+
+### Added (housing, L2 orange layer)
+1. **Broadstone on Trinity** (`1701 Rogers Rd, Fort Worth 76107`, Trinity Trails / University Park Village edge, near Cultural District & TCU):
+   - Official site (`broadstoneontrinity.com/floorplans/torino/` and `/floorplans/rodin/`, Greystar-powered, Dec 21, 2026):
+     - **Torino** 2/2, **1,114 sf**: **#1-333** and **#1-338** (Bldg 1 Fl 3, available now) — **$2,080/mo base**, **$2,127/mo* Total Monthly Leasing Price** (15-month lease; includes $47/mo fixed mandatory monthly fees) — **flagged** ($2,101–$2,200).
+     - **Rodin** 2/2, **1,385 sf**: **#2-409** (Bldg 1 Fl 4, available now) — **$2,144/mo base**, **$2,191/mo* Total Monthly Leasing Price** (15-month lease; includes $47/mo fixed mandatory monthly fees) — **flagged** ($2,101–$2,200).
+     - Confirm 12-month vs 15-month pricing, itemized $47/mo fee breakdown, and Jan 2027 hold with leasing.
+   - Parking: Controlled Access Parking Garage verified on official eBrochure (`BroadstoneonTrinity_eBrochure_Final_GS.pdf`) and Esri World Imagery (multi-level wrapped concrete structure); garage fee unstated on site (confirm unreserved parking is $0 before applying).
+   - Quality & surroundings: Official gallery photos inspected (`7_img_0021`, `9_img_0027`) — modern two-tone white/matte-black cabinets, white quartz counters, marble-veined tile backsplash, stainless appliances, wood-look plank floors, balcony facing Trinity River greenery. Walk Score 43 (`walkscore.com`); direct Trinity Trails access, 0.2 mi to University Park Village, 0.5 mi to Fort Worth Zoo, 1.1 mi to TCU; 24/7 indoor/outdoor fitness studio, 2 resort pools, bark park & dog spa (no EV chargers or bike storage per FAQ).
+   - Pin: Esri PointAddress `32.7257705, -97.3644726` (score 100).
+
+### Added (gyms, D.gyms — independent)
+1. **Gym Evolution** (`606 Grace Ave, Fort Worth 76111`, River East) — `gymevolveftw.com`, family-owned 24/7 hardcore bodybuilding/strength gym since 2020; $39.99/mo no contracts; 5 squat racks, dumbbells 10–200 lbs, indoor/outdoor training. Pin: Esri PointAddress `32.7722036, -97.3075554`.
+2. **Fort Worth Barbell** (`955 N Sylvania Ave, Fort Worth 76111`) — `barbellfortworth.com`, independent 24/7 bodybuilding/powerlifting gym; $49.99/mo (12-mo + $100 enroll + $20/qtr) or $69.99/mo M2M ($50 enroll + $54.99 annual); powerlifting area, infrared & steam saunas. Pin: Esri PointAddress `32.7771223, -97.3089046`.
+3. **Westfork Fitness** (`4648 White Settlement Rd, Fort Worth 76114`, River District) — `westforkfitness.com/gym`, private 24/7 10,000 sf boutique strength gym with capped membership; Official Hammer Strength Certified Training Center, 3 Olympic power racks, 9 bench stations, dumbbells to 150 lbs, cedar saunas, posing room, towel service (rate not posted online; in-person sign-up). Pin: Esri PointAddress `32.7603803, -97.3907865`.
+
+### Added (supplement stores, D.supp — local independent)
+1. **Nutrition Nation (Westworth Village / Fort Worth)** (`6530 Hawks Creek Ct Suite 101, Westworth Village 76114`) — `nutrition-nation.com/locations/` & `/products/`, veteran-owned independent DFW supplement store since 2008; Mon–Fri 9a–8p, Sat 10a–6p, Sun 12p–5p; stocks exclusive Inroads Nutrition Over Heat & Bloodshed pre-workouts plus pre-workout powders/tabs/drinks. Pin: Esri Subaddress `32.7579450, -97.4272912`.
+
+### Reviewed and rejected (not added)
+- **The Kelley at Samuels Ave** (`769 Samuels Ave, Fort Worth 76102`): surface parking, carports, and individual carriage garages rather than a community parking garage (Esri World Imagery + official FAQ).
+- **Bexley Clearfork** (Fort Worth): official amenities confirm surface/detached garages/carports, no community parking garage.
+- **The George at Clearfork** (Fort Worth): 2/2 starts at $2,727/mo (over cap).
+- **217 Barrington Ln** (Lewisville 75067) & **2521 Rue De Vl** (Irving 75038): HAR townhomes both Under Contract – P (pending).
+- **1604 Tribeca Way** (75204) & **1583 Fiji St** (75203): HAR townhomes at $2,450/mo (above ~$2,400 ceiling).
+- **5 unseen HAR single-family houses** (5715 Victor St, 813 Leslie Ln, 4425 Jenkins St, 618 Ava Trl, 131 Old Mill Cir): single-family houses, skipped.
+- **Flex-It Gym** (`8157 White Settlement Rd, Fort Worth 76108`): official memberships page has unfinished template placeholders (`At [Gym Name]`, `$398`).
+
 ## 2026-12-20 (America/Chicago) — daily update
 
 Daily pass one day after Dec 19. Rules unchanged: January 2027 move, 2+ BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory monthly fees and garage charges ($2,100 baseline; anything between is flagged), community parking garage for apartments, private/attached garage for townhomes (up to about $2,400, flagged; Downtown Dallas, Bishop Arts, and White Rock Lake prioritized first), actual unit rows instead of "starting at" rents, pets allowed, Plano excluded. Dec 15 standing rule applied: apartment prices taken only from the property's own website or official availability page (never aggregators).
