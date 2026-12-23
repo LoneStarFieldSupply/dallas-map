@@ -810,5 +810,12 @@ window.HOUSING_PHOTOS={
     "credit": "Broadstone on Trinity (official site)",
     "note": "Official property gallery photo inspected Dec 21, 2026.",
     "checked": "2026-12-21"
+  },
+  "L2|427 W 10th St #303": {
+    "gallery": "https://www.har.com/homedetail/427-w-10th-st-303-dallas-tx-75208/14423896",
+    "credit": "HAR.com (NTREIS listing, MLS 21386877)",
+    "checked": "2026-12-23",
+    "linkType": "listing",
+    "note": "No photo used: the only photos are MLS listing images (13), and there is no official property gallery for this single-unit rental. The link opens the HAR listing."
   }
 };

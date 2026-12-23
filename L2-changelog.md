@@ -1,5 +1,42 @@
 # L2 listings changelog
 
+## 2026-12-23 (America/Chicago) — daily update
+
+Daily pass one day after Dec 22. `git pull` showed local main up to date at cc79509 (the Dec 22 changelog-only update). Rules unchanged: January 2027 move, 2+ BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory monthly fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (modestly over $2,200 allowed per earlier practice, up to about $2,400, flagged; Downtown Dallas, Bishop Arts, and White Rock Lake prioritized first), actual unit rows instead of "starting at" rents, Plano excluded. Dec 15 standing rule applied: apartment prices taken only from the property's own website or official availability page; HAR/MLS listings used for townhomes.
+
+Sources: HAR rental results (first page per ZIP, newest first, through the web fetcher; direct requests and headless Chrome got 403) for all 22 ZIPs (priority townhome ZIPs 75208, 75203, 75202, 75214, 75218, 75226 first, then 75201, 75204, 75206, 75207, 75219, 75238, 75246, 75001, 75019, 75038, 75039, 75056, 75057, 75063, 75067, 76051), plus Fort Worth ZIPs 76102, 76103, 76104, 76107, 76109 and 76110. 1,099 total rows parsed for the 22 ZIPs (176 in-range: 2+ BR, >=1,100 sf, $1,400–$2,450; 95 non-Single-Family). 14 rows were new vs the Dec 22 sweep; none of them is in range (all over $2,450, under 1,100 sf, 1BR, or single-family). 337 Fort Worth rows parsed. Official sites rechecked: Main 3 Downtown, Manor House, The Drake White Rock, Parkview Turtle Creek, and Fort Worth communities The Cooper, The Depot, Deco 969. Web searches covered priority-area townhomes, Fort Worth apartments/townhomes, new gyms and independent supplement stores (plus the local OSM extract).
+
+**Added: 1 housing (427 W 10th St #303, L2). No gym or supplement store added.** Nothing removed or changed. L2 goes from 58 to **59**. Gyms stay **111**. Supplement stores stay **64**. `housing-photos.js` updated with `L2|427 W 10th St #303` (source-listing link only; MLS photos not used).
+
+### Added (housing, L2 orange layer)
+1. **427 W 10th St #303** (`427 W 10th St #303, Dallas 75208`, Bishop Arts District / North Oak Cliff; Bishop Arts 10th Street Condominiums, built 2018):
+   - HAR/NTREIS MLS 21386877 (checked Dec 23, 2026; corroborated on Coldwell Banker's MLS page): townhouse condo, 2 bed / 2.5 bath, **1,585 sf**, **$2,245/mo**, For Rent Active. Price reduced Dec 21, 2026 from $2,495 (listed Sep 15 at $2,750). Earlier passes logged it only at $2,495 as over the ~$2,400 ceiling, so it was re-evaluated after the reduction.
+   - Price: $45 over the $2,200 apartment cap, $145 over the $2,100 baseline; within the ~$2,400 townhome ceiling used for priority-area townhomes in earlier entries (e.g. 2080 Kelly Ave #108 at $2,395). No monthly fees listed. Tenant pays all utilities, grounds care, insurance and pest control. Special: $300 off the 2nd full month (face rent used). Deposit $2,245; application $95.
+   - Garage: HAR "Garages 2 / Attached"; MLS parking attached garage, 2 spaces.
+   - Availability: MLS available date Sep 15, 2026, still active; January 2027 start not confirmed.
+   - Quality: 13 MLS photos inspected. Bright open living/dining, wood-look plank floors, dark flat-panel kitchen with dark quartz counters and island, stainless appliances, large windows, modern exterior with ground-level garage doors. Clean, updated, comparable to reference listings.
+   - Pets: 1 pet with owner approval, no cats; assistance animals not addressed separately.
+   - Walkability: Walk Score 93 (walkscore.com). Luxx Sports Nutrition about 0.2 mi, Anytime Fitness Bishop Arts about 0.3 mi straight-line.
+   - Reason added: priority-area newer townhome with attached 2-car garage, well over 1,100 sf, price modestly over $2,200 after a reduction, good condition in photos, very walkable.
+   - Pin: Esri PointAddress for 427 W 10th St, `32.745421795522, -96.829654209702` (score 100).
+
+### Checked and not added (housing)
+- **New HAR rows (14 vs Dec 22):** 2607 Calvin St #2 ($3,490), 2305 Worthington St #119 ($3,500), 2840 Lee St ($3,349), 2852 Lee St ($3,795), 3225 Turtle Creek Blvd #809 ($2,950), 3701 Turtle Creek Blvd 10H ($3,500, 1,083 sf) are over budget; 7151 Gaston Ave #907 (992 sf) and 4926 Reiger Ave F (573 sf) are under 1,100 sf; 2802 Greenville Ave C and 2200 Victory Ave #1501 are 1BR; 817 Calcot Dr, 572 Courtyard Ln, 336 W College St and 5530 Anita St are single-family houses.
+- **Priority townhomes (Downtown, Bishop Arts/Oak Cliff, White Rock/Lakewood):** besides 427 W 10th #303, in-range priority rows were already logged or mapped (427 W 10th St #601 $2,500, 1583 Fiji St $2,450, 10030 Garland Rd #0203 $2,299 in mapped Eastlake Residences, 4703 Columbia Ave #104 already mapped).
+- **Fort Worth HAR townhomes:** 1320 May St #200 (76104, 2/2.5, 1,260 sf, $1,945) has one assigned carport, no garage. 3261 Donnelly Cir #706 (76107, 2/2.5, 1,206 sf, $1,900) has a carport. 3025 Hulen Ct (76109, 2/2, 1,184 sf, $2,050, 1975) has an attached carport. 4415 Bellaire Dr S 201S (76109, 2/1.5, 1,101 sf, $1,825, 1972) has a carport. 3636 Dexter Ave #3634 (76107, 3BR, $1,735, 1981) has carports. 1112 Galveston Ave #3 (76104, $2,450) is at the top of the townhome window. **1705 Ash Crescent St** (76104, Morningside/east side, 3BR, 1,589 sf, $1,900, 2022, attached 1-car garage): photos show builder-grade finishes (dark builder cabinets, laminate floors, carpeted upstairs, basic baths), below the reference listings, and it is a 3BR outside the walkable core areas. Not added.
+- **Fort Worth apartments on official sites:** **The Cooper** (1001 W Rosedale St) shows B3 (1,283 sf) and TH2 (1,603 sf) as "Call for details", so no official price. **The Depot** (555 Elm St): C1 Loft 1,168 sf from $1,871.50 total is next available 3/6/2027 (after January); C2 Loft from $2,280.50 is over the cap; B1/B2 are under 1,100 sf. **Deco 969** (969 Commerce St): 2BR from $3,826. Over the cap.
+- **Main 3 Downtown** (1407 Main St): official floor plans still show B2 (Flats) 1,100 sf from $1,802, available 1/3/2027. Still not added: community parking garage unverified (Dec 22 finding).
+- **Manor House** (1222 Commerce St): Suite 2B.1 #410 now "Starting at $1,770", still **Available Feb 01**. Not added.
+- **The Drake White Rock** (7450 Coronado Ave): all plans still "No units available right now".
+- **Parkview Turtle Creek** (2555 Turtle Creek Blvd): official floor-plan page returned a Cloudflare security check (403) again, so no official 2BR price was read. Not added.
+
+### Gyms and supplement stores
+- Gym candidates: Oak Cliff list rechecked (Planet Fitness 12th St, Anytime Fitness Bishop Arts, Colaw already mapped; Inspire Fitness Dallas is group/personal training, already reviewed). New-gym results were planned openings (EōS southwest Fort Worth 2027, Crunch Fort Worth ~Jul 2027) or already mapped Fort Worth gyms. OSM fitness centres not near mapped gyms were studios, boxing gyms or already in the studios layer. None added.
+- Supplement candidates: Minor's Sports Supplements (615 Commerce St, Fort Worth) is marked closed on MapQuest. Great Earth Vitamins (official site lists 68 Brooks Lane, Sadler TX; directories list 5403 Arapaho Rd, Dallas) is a vitamin store with no evidence of a strong OTC pre-workout selection and conflicting addresses. Other results were chains or mapped stores. None added.
+
+### Notes
+- No property, landlord, agent, gym or store contact, applications, tours, memberships or payments from this pass.
+
 ## 2026-12-22 (America/Chicago) — daily update
 
 Daily pass one day after Dec 21. `git pull --ff-only` fast-forwarded local main from 1a05f28 to 12322b4 (the Dec 19, Dec 20 and Dec 21 updates). Rules unchanged: January 2027 move, 2+ BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory monthly fees and garage charges ($2,100 baseline; anything between is flagged), community parking garage for apartments, private/attached garage for townhomes (default up to $2,100; Downtown Dallas, Bishop Arts, and White Rock Lake prioritized first), actual unit rows instead of "starting at" rents, pets allowed, Plano excluded. Dec 15 standing rule applied: apartment prices taken only from the property's own website or official availability page (never aggregators).
