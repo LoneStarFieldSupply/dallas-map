@@ -1,5 +1,44 @@
 # L2 listings changelog
 
+## 2026-12-24 (America/Chicago) — daily update
+
+Daily pass one day after Dec 23. `git pull` showed local main up to date at 2e5f6a2 (the Dec 23 update). Rules unchanged: January 2027 move, 2+ BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory monthly fees and garage charges ($2,100 baseline; anything $2,101–$2,200 is flagged), community parking garage for apartments, private/attached garage for townhomes (Downtown Dallas, Bishop Arts, and White Rock Lake prioritized first), actual unit rows instead of "starting at" rents, Plano excluded. Dec 15 standing rule applied: apartment prices taken only from the property's own website or official availability page; HAR/MLS listings used for individually owned townhomes.
+
+Sources: HAR rental results (first page per ZIP, newest first, through the web fetcher) for all 22 ZIPs (priority townhome ZIPs 75208, 75203, 75202, 75214, 75218, 75226 first, then 75201, 75204, 75206, 75207, 75219, 75238, 75246, 75001, 75019, 75038, 75039, 75056, 75057, 75063, 75067, 76051), plus Fort Worth ZIPs 76102, 76103, 76104, 76107, 76109 and 76110. 1,099 rows parsed for the 22 ZIPs (175 in range: 2+ BR, >=1,100 sf, $1,400–$2,450; 95 non-Single-Family) and 337 Fort Worth rows. 9 rows were new vs the Dec 23 sweep; 1 of them is in range and it is a single-family house. Price changes vs Dec 23 were checked: none moved a qualifying apartment or townhome into range. Official sites rechecked: Parkview Turtle Creek, Manor House, Main 3 Downtown, The Drake White Rock, and Fort Worth communities The Cooper and The Depot; Victoria Row townhomes (Cedars). Craigslist townhome posts surfaced by web search were checked. Web searches and the local OSM extract covered gyms and independent supplement stores.
+
+**Added: 2 gyms (Amped Fitness Fort Worth — La Gran Plaza, and Amped Fitness Fort Worth — Hulen Bend), both chain-layer entries. No housing or supplement store added.** Nothing removed or changed. L2 stays **59**. Gyms go from 111 to **113** (68 → 70 chain, 43 independent). Supplement stores stay **64**. `housing-photos.js` unchanged.
+
+### Added (gyms, "Chain walk-in gyms" layer, chain:true)
+1. **Amped Fitness (Fort Worth — La Gran Plaza)** (`4200 S Freeway Ste 1725, Fort Worth 76115`):
+   - Official site (`ampedfitness.com/location/gym-in-la-gran-tx/`, Dec 24, 2026): listed at 4200 South Fwy; the La Gran Plaza mall directory lists Suite #1725 and store hours "Open 24/7" every day (the official page's hours field was blank). Described as a 50,000+ sq ft gym: strength equipment, free weights, cardio, functional area, dry sauna, locker rooms, recovery zone, group classes.
+   - Pricing: memberships "starting at $14.99/mo". The La Gran join page rendered Basic $14.99/mo, VIP $24.99/mo, Revamped $29.99/mo (normally $39.99/mo); $50 enrollment fee shown waived; month-to-month.
+   - Pin: Esri PointAddress `32.686807062797, -97.32477281118` (score 100); Nominatim reverse geocode names La Gran Plaza, 4200 South Freeway. About 1.3 mi straight-line from The Castle MetroFlex Gym (Fort Worth).
+   - Reason added: large 24/7 full-service chain gym in Fort Worth, open per the mall directory, not previously mapped or reviewed; comparable to chain entries such as CLUB4 Fitness (Coppell).
+2. **Amped Fitness (Fort Worth — Hulen Bend)** (`6242 Hulen Bend Blvd, Fort Worth 76132`):
+   - Official site (`ampedfitness.com/location/gym-in-hulen-tx/`, Dec 24, 2026): 6242 Hulen Bend Blvd, (682) 224-2133, hours "Open 24 Hours". Same 50,000+ sq ft format and amenities as above.
+   - Official join page (`join-hulen`): Basic $14.99/mo, VIP $24.99/mo, Revamped $29.99/mo (normally $39.99/mo); $50 enrollment fee shown waived; 24/7 club access; month-to-month.
+   - Pin: Esri PointAddress `32.661935273866, -97.404462163059` (score 100), reverse geocode matches. About 0.9 mi straight-line from Absolute Recomp Fort Worth.
+   - Reason added: large 24/7 full-service chain gym in southwest Fort Worth, open per its official page, not previously mapped or reviewed.
+   - Neither entry claims a new opening.
+
+### Checked and not added (housing)
+- **New HAR rows (9 vs Dec 23):** 3420 Umyousef Ct (Irving, $4,200), 1141 Timberlake Ln (Lewisville, $3,250) and 646 Harter Rd (75218, $3,850) are single-family houses; 2100 N Fitzhugh Ave F (75204, townhouse condo, 2BR 1,394 sf, $2,600) is over the townhome range; 5813 Llano Ave (1BR), 4927 San Jacinto St #105 (1BR), 4926 Reiger Ave B (studio) and 4033 Gilbert Ave #105 (1BR) are under 2BR; **914 E Hattie St** (Fort Worth 76104, $1,580, 3BR 1,278 sf) is a single-family house.
+- **Parkview Turtle Creek** (2555 Turtle Creek Blvd): official floor plans loaded today (headless browser). 2BR plans start at $4,349/mo (B1, 1,230 sf). Over the cap.
+- **Manor House** (1222 Commerce St): Suite 2B.1 #410 "Starting at $1,770", still **Available Feb 01**. Not added.
+- **Main 3 Downtown** (1407 Main St): B2 (Flats) now 1 available, #14-0401, $1,794–$2,012, available 1/3/2027. Still not added: community parking garage unverified (Dec 22 finding).
+- **The Drake White Rock** (7450 Coronado Ave): official floor plans show "Rent: Call for details" for all plans, so no official price. Not added.
+- **The Cooper** (Fort Worth): B3 and TH2 still "Call for details". **The Depot** (Fort Worth): C1 Loft from $1,871.50 total monthly leasing price unchanged (next availability previously 3/6/2027); C2 Loft from $2,280.50 over the cap.
+- **Victoria Row** townhomes (1110 Parker St, Cedars 75215; official site): 2BR from $2,799 total monthly leasing price. Over the cap.
+- **Craigslist townhome posts:** 9215 Garland Rd #0221 (Reserve at White Rock, already mapped; a unit in a mapped community, same handling as Dec 14); 9215 Garland Rd #0313 TH is 1BR; 629 N Tyler St #108 (Bishop Arts, $2,750) already logged as over the townhome ceiling.
+- **Priority townhomes:** no new in-range townhome rows in the priority ZIPs; existing in-range rows (427 W 10th St #303 mapped, 427 W 10th St #601 $2,500, 1583 Fiji St $2,450, 10030 Garland Rd #0203, 4703 Columbia Ave #104 mapped) are unchanged.
+
+### Gyms and supplement stores
+- Gym candidates: Gold's Gym North Dallas (14060 N Dallas Pkwy) is already mapped; Planet Fitness Duncanville and Davis Gym (Keller) are outside scope; Bishop Arts Fitness is a coaching facility already reviewed. None other added.
+- Supplement candidates: **Xtreme Supplement Depot** (MapQuest lists 5811 Camp Bowie Blvd, Fort Worth 76107, as open; other directories list 3300 Western Center Blvd, 76137; the official site did not load) has no official page evidence of a strong OTC pre-workout selection and conflicting addresses. **Olympia Sports Supplements** (2831 W 7th St, Fort Worth) shows an old post saying it dissolved. OSM candidates Nutrizone (Mesquite, a smoothie/Herbalife shop) and New You Fitness Nutrition (Mesquite) are outside scope or not supplement stores. None added.
+
+### Notes
+- No property, landlord, agent, gym or store contact, applications, tours, memberships or payments from this pass.
+
 ## 2026-12-23 (America/Chicago) — daily update
 
 Daily pass one day after Dec 22. `git pull` showed local main up to date at cc79509 (the Dec 22 changelog-only update). Rules unchanged: January 2027 move, 2+ BR, at least 1,100 sf, $2,200 hard cap for apartments including mandatory monthly fees and garage charges ($2,100 baseline), community parking garage for apartments, private/attached garage for townhomes (modestly over $2,200 allowed per earlier practice, up to about $2,400, flagged; Downtown Dallas, Bishop Arts, and White Rock Lake prioritized first), actual unit rows instead of "starting at" rents, Plano excluded. Dec 15 standing rule applied: apartment prices taken only from the property's own website or official availability page; HAR/MLS listings used for townhomes.
